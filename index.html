@@ -1954,6 +1954,284 @@ body{font-size:17px;color:var(--ink);background:#fff}
   .area-b .ar-ph img{position:absolute;inset:0}
 }
 @media (min-width:1200px){.ar-tx .ar-d{white-space:nowrap;max-width:none;font-size:16px}}
+/* ===================== 우리가 일하는 방식 (How We Create Impact) · 2026.11 ===================== */
+@media (min-width:901px) and (max-width:1240px){.tabs{gap:18px}.tabs a{font-size:14px}.logo span{display:none!important}.pswitch{margin-left:16px}}
+.wi-sec{scroll-margin-top:140px}
+.wi-en{display:block;font-family:var(--lat);font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--orange-ink);text-transform:uppercase}
+.wi-hero h1 em{font-style:normal;color:var(--brand)}
+.wi-hero .wi-key{font-size:clamp(18px,1.6vw,22px);font-weight:700;color:var(--ink);line-height:1.55;letter-spacing:-.03em;max-width:34em;margin-bottom:18px;border-left:3px solid var(--brand);padding-left:18px}
+.wi-ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:clamp(40px,5vw,64px)}
+.wi-ways a{display:flex;flex-direction:column;gap:6px;padding:24px 24px 28px 0;border-right:1px solid var(--rule)}
+.wi-ways a+a{padding-left:24px}
+.wi-ways a:last-child{border-right:0}
+.wi-ways b{font-size:20px;font-weight:700;letter-spacing:-.03em;color:var(--ink);margin-top:4px}
+.wi-ways .d{font-size:14.5px;color:var(--mute);line-height:1.6}
+.wi-ways a:hover b{color:var(--orange-ink)}
+.wi-ways .sidx{margin-bottom:6px}
+
+/* 01 Double impact */
+.dbl{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,280px) minmax(0,1fr);align-items:stretch}
+.dbl-side{background:var(--stone);border-radius:16px;padding:28px 28px 22px}
+.dbl-side.r{background:var(--peach-bg)}
+.dbl-side h3{font-size:clamp(20px,2vw,26px);font-weight:700;margin:8px 0 14px}
+.dbl-side ol{list-style:none;margin:0;padding:0}
+.dbl-side li{display:flex;gap:12px;align-items:baseline;padding:13px 0;border-top:1px solid rgba(0,0,0,.08);font-weight:600;font-size:16px}
+.dbl-side li i{font-style:normal;font-family:var(--serif);color:var(--brand);font-size:19px;min-width:22px;font-weight:600}
+.dbl-core{position:relative;display:flex;align-items:center;justify-content:center;min-height:240px}
+.dbl-core:before,.dbl-core:after{content:"";position:absolute;top:50%;height:2px;background:var(--brand);width:calc(50% - 74px)}
+.dbl-core:before{left:4px}.dbl-core:after{right:4px}
+.dbl-ar{position:absolute;top:50%;width:12px;height:12px;border-top:2px solid var(--brand);border-left:2px solid var(--brand);margin-top:-6px}
+.dbl-ar.l{left:4px;transform:rotate(-45deg)}
+.dbl-ar.r{right:4px;transform:rotate(135deg)}
+.dbl-hub{position:relative;z-index:1;width:148px;height:148px;border-radius:50%;background:var(--brand);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 12px var(--peach-bg)}
+.dbl-hub small{font-family:var(--lat);font-size:11px;font-weight:800;letter-spacing:.14em;opacity:.9}
+.dbl-hub b{font-size:20px;font-weight:800;margin-top:4px;line-height:1.3}
+.dbl-eq{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;padding:20px 22px;border:1px dashed var(--brand);border-radius:14px;font-weight:700;font-size:17px;text-align:center}
+.dbl-eq i{font-style:normal;color:var(--brand);font-weight:800}
+.dbl-eq em{font-style:normal;font-family:var(--lat);color:var(--orange-ink);font-weight:800;letter-spacing:.1em}
+.wi-ex{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.wi-ex button{text-align:left;display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid var(--rule);border-radius:12px;background:#fff;transition:border-color .15s}
+.wi-ex button:hover{border-color:var(--brand)}
+.wi-ex small{font-size:12.5px;color:var(--mute);font-weight:700}
+.wi-ex b{font-size:16.5px}
+.wi-ex span{font-size:14px;color:var(--mute)}
+
+/* 02 Orange puzzle */
+.pz{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,290px) minmax(0,1.25fr);align-items:stretch}
+.pz-col{background:#fff;border-radius:16px;padding:26px}
+.pz-col h3{font-size:19px;font-weight:700;margin:6px 0 16px}
+.pz-col ul{list-style:none;margin:0;padding:0}
+.pz-need li{padding:11px 0;border-top:1px solid var(--rule);font-weight:600;font-size:15px}
+.pz-types{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pz-types li{background:var(--stone);border-radius:10px;padding:14px 16px;font-weight:700;font-size:14.5px;line-height:1.45}
+.pz-types li:last-child:nth-child(odd){grid-column:1/-1}
+.pz-hub{position:relative;display:flex;align-items:center;justify-content:center;padding:20px 26px}
+.pz-hub:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed var(--brand)}
+.pz-piece{position:relative;z-index:1;background:var(--brand);color:#fff;border-radius:18px;padding:24px 18px;text-align:center;width:100%}
+.pz-piece:before,.pz-piece:after{content:"";position:absolute;top:50%;width:24px;height:24px;margin-top:-12px;border-radius:50%;background:var(--brand)}
+.pz-piece:before{left:-12px}.pz-piece:after{right:-12px}
+.pz-piece small{display:block;font-family:var(--lat);font-size:10.5px;font-weight:800;letter-spacing:.16em;opacity:.85}
+.pz-piece b{display:block;font-family:var(--lat);font-size:22px;font-weight:800;letter-spacing:.02em;margin:6px 0 2px}
+.pz-piece span{display:block;font-size:13.5px;opacity:.9}
+.pz-piece ul{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.35);display:flex;justify-content:center;gap:6px 12px;flex-wrap:wrap;font-size:13.5px;font-weight:700}
+.pz-flow{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}
+.pz-flow li{padding:20px 18px 0 0}
+.pz-flow li+li{padding-left:18px;border-left:1px solid var(--rule)}
+.pz-flow b{display:block;font-size:16px;font-weight:700;margin:6px 0 4px;letter-spacing:-.02em}
+.pz-flow span{font-size:14px;color:var(--mute);line-height:1.6;display:block}
+.pz-bottom{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;align-items:center}
+.pz-quote{font-size:clamp(18px,1.7vw,23px);font-weight:700;line-height:1.6;letter-spacing:-.03em;border-left:3px solid var(--brand);padding-left:24px;margin:0;color:var(--ink)}
+.pz-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+.pz-stats div{background:#fff;border-radius:12px;padding:18px 20px}
+.pz-stats dd{margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:800;color:var(--navy);letter-spacing:-.03em}
+.pz-stats dt{font-size:13.5px;color:var(--mute)}
+.pz-src{grid-column:1/-1}
+
+/* 03 Local impact — 협력 구조도 */
+.hub{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 44px;align-items:center;justify-items:center;padding:28px 0;max-width:1120px;margin:0 auto}
+.hub-ring{position:absolute;left:50%;top:50%;width:74%;height:92%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,var(--peach-bg) 0%,var(--peach-bg) 70%,rgba(255,242,232,0) 100%);z-index:0}
+.hub-lines{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
+.hub-lines line{stroke:var(--brand);stroke-width:1.5;stroke-dasharray:5 5;vector-effect:non-scaling-stroke}
+.hub-tag{grid-column:1;grid-row:1;justify-self:start;align-self:start;position:relative;z-index:1}
+.hub-tag b{display:block;font-size:17px;font-weight:700;margin-top:4px}
+.hub-tag p{font-size:14px;color:var(--mute);max-width:15em}
+.hub-node{position:relative;z-index:1;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:18px 20px;width:100%;max-width:300px;box-shadow:0 12px 28px rgba(17,26,38,.07)}
+.hub-node h4{font-size:18px;font-weight:700;margin:4px 0 6px}
+.hub-node p{font-size:14px;color:var(--char);line-height:1.6}
+.hub-node.t{grid-column:2;grid-row:1}.hub-node.l{grid-column:1;grid-row:2}.hub-node.r{grid-column:3;grid-row:2}.hub-node.b{grid-column:2;grid-row:3}
+.hub-core{position:relative;z-index:1;grid-column:2;grid-row:2;width:min(100%,250px);aspect-ratio:1;border-radius:50%;background:var(--brand);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:26px;box-shadow:0 0 0 12px rgba(245,100,0,.16)}
+.hub-core img{height:22px;width:auto;margin-bottom:8px}
+.hub-core b{font-size:21px;font-weight:800}
+.hub-core p{font-size:13.5px;line-height:1.55;margin-top:6px;opacity:.95}
+.biz{list-style:none;margin:56px 0 0;padding:0;border-top:1px solid var(--ink)}
+.biz-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;margin:64px 0 0}
+.biz-h h3{font-size:clamp(22px,2.2vw,28px);font-weight:700}
+.biz-h+.biz{margin-top:18px}
+.biz li{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1.3fr) minmax(0,.9fr);gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--rule)}
+.biz .k{font-weight:700;font-size:16.5px}
+.biz .ar{color:var(--brand);font-weight:800;font-size:20px;text-align:center}
+.biz .v{font-size:16px;color:var(--char)}
+.biz .e{justify-self:end}
+
+/* 04 Collective impact */
+.col-in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.col-in div{position:relative;background:#fff;border-radius:12px;padding:18px 16px 20px;text-align:center}
+.col-in div:after{content:"";position:absolute;left:50%;bottom:-30px;width:2px;height:22px;margin-left:-1px;background:var(--brand)}
+.col-in div:before{content:"";position:absolute;left:50%;bottom:-36px;margin-left:-6px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--brand)}
+.col-in b{display:block;font-size:16px;font-weight:700}
+.col-in span{display:block;font-size:13px;color:var(--mute);margin-top:4px;line-height:1.5}
+.col-goal{margin-top:46px;background:var(--navy);color:#fff;border-radius:16px;padding:26px 32px;display:grid;grid-template-columns:auto 1fr;gap:10px 28px;align-items:center}
+.col-goal .wi-en{color:#ff9a52}
+.col-goal b{font-size:clamp(19px,1.9vw,24px);font-weight:700;letter-spacing:-.03em}
+.col-goal p{color:rgba(255,255,255,.75);font-size:15px}
+.col-bb{margin-top:14px;display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:28px;background:#fff;border-radius:16px;padding:28px 32px}
+.col-bb h3{font-size:22px;font-weight:700;margin:6px 0 10px}
+.col-bb>div>p{font-size:14.5px;color:var(--mute)}
+.col-bb ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.col-bb li{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule);font-weight:600;font-size:15px;line-height:1.5}
+.col-bb li .sidx{font-size:18px}
+.col-vs{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.col-vs div{border-radius:14px;padding:22px 24px;border:1px solid var(--rule);background:#fff}
+.col-vs div.on{border:1.5px solid var(--brand)}
+.col-vs small{display:block;font-size:12.5px;font-weight:800;color:var(--mute);letter-spacing:.04em}
+.col-vs div.on small{color:var(--orange-ink)}
+.col-vs p{font-size:15.5px;margin-top:6px;font-weight:600}
+
+/* 6단계 프로세스 */
+.wsteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.wsteps li{position:relative;padding-right:18px}
+.wsteps .dot{position:relative;display:flex;align-items:center;margin-bottom:20px}
+.wsteps .dot b{position:relative;z-index:1;width:54px;height:54px;flex-shrink:0;border-radius:50%;border:1.5px solid var(--brand);color:var(--brand);background:#fff;font-family:var(--serif);font-size:22px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.wsteps li:last-child .dot b{background:var(--brand);color:#fff}
+.wsteps .dot:after{content:"";position:absolute;left:54px;right:-18px;top:50%;height:1.5px;background:rgba(245,100,0,.45)}
+.wsteps li:last-child .dot:after{display:none}
+.wsteps h3{font-size:19px;font-weight:700;margin:4px 0 8px;letter-spacing:-.03em}
+.wsteps p{font-size:14.5px;color:var(--mute);line-height:1.65}
+.wloop{margin-top:36px;display:flex;align-items:center;gap:14px;padding:16px 22px;border-radius:12px;background:var(--peach-bg);font-weight:700;font-size:15px;color:var(--char)}
+.wloop i{font-style:normal;color:var(--brand);font-size:24px;line-height:1}
+
+/* 기업 역량 연결 */
+.mt{border-top:1px solid var(--ink)}
+.mt-row{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1.25fr) minmax(0,1.1fr);gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--rule)}
+.mt-row.mt-head{padding:12px 0;font-size:12.5px;font-weight:800;color:var(--mute);letter-spacing:.04em}
+.mt-cap b{display:block;font-size:18px;font-weight:700;letter-spacing:-.03em}
+.mt-ar{color:var(--brand);font-size:22px;text-align:center;font-weight:800}
+.mt-soc{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.mt-soc li{background:var(--peach-bg);color:#7a3300;border-radius:999px;padding:6px 13px;font-size:14px;font-weight:600}
+.mt-ref{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.tref{font-size:13.5px;font-weight:600;color:var(--char);text-align:left;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(0,0,0,.25)}
+.tref:hover{color:var(--orange-ink)}
+.tref em{font-style:normal;color:var(--mute);font-size:12px;margin-left:4px;text-decoration:none}
+.mt-note{margin-top:24px;padding:18px 22px;background:#fff;border-left:3px solid var(--brand);font-size:14.5px;color:var(--char);line-height:1.7}
+
+/* 로컬 임팩트 사례 카드 */
+.lst{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;padding:5px 11px;border-radius:999px;letter-spacing:-.01em;white-space:nowrap}
+.lst:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.lst.run{background:#e6f4ea;color:#1d6e3a}
+.lst.done{background:#eceff3;color:#344054}
+.lst.prop{background:var(--peach-bg);color:#a34200;box-shadow:inset 0 0 0 1px #f2a56c}
+.lc-legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:24px;font-size:13.5px;color:var(--mute)}
+.lcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.lcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.lc-ph{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:var(--stone)}
+.lc-ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.lcard:hover .lc-ph img{transform:scale(1.03)}
+.lcard.prop .lc-ph img{filter:saturate(.55)}
+.lc-ph .lst{position:absolute;left:14px;top:14px}
+.lc-ph .lc-ref{position:absolute;right:12px;bottom:10px;font-size:11.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:4px}
+.lc-b{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.lc-no{font-family:var(--lat);font-weight:800;font-size:12px;letter-spacing:.12em;color:var(--orange-ink)}
+.lc-no span{color:var(--mute);letter-spacing:0;font-weight:600;margin-left:8px}
+.lc-b h3{font-size:22px;font-weight:700;letter-spacing:-.035em}
+.lc-msg{font-size:15px;color:var(--char)}
+.lc-tags{display:flex;flex-wrap:wrap;gap:6px}
+.lc-tags span{font-family:var(--lat);font-size:11.5px;font-weight:800;letter-spacing:.06em;border:1px solid var(--rule);border-radius:6px;padding:3px 8px;color:var(--mute)}
+.lc-pt{font-size:13.5px;color:var(--mute);line-height:1.6}
+.lc-pt b{color:var(--char);font-weight:700;margin-right:6px}
+.lc-f{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lc-part{margin-top:96px}
+
+/* 로컬 사례 상세 (모달) */
+.ls-ps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ls-ps div{background:var(--stone);border-radius:12px;padding:16px 18px}
+.ls-ps small{display:block;font-family:var(--lat);font-weight:800;font-size:11.5px;letter-spacing:.12em;color:var(--orange-ink);margin-bottom:4px}
+.ls-core{margin:0;padding-left:18px;display:grid;gap:4px}
+.ls-pt>div{display:grid;grid-template-columns:minmax(0,200px) 1fr;gap:14px;padding:11px 0;border-top:1px solid var(--rule)}
+.ls-pt b{font-weight:700}
+.ls-pt small{display:block;color:var(--mute);font-size:12px;font-weight:600}
+.ls-pt .wv b{color:var(--orange-ink)}
+.ls-warn{background:var(--peach-bg);box-shadow:inset 0 0 0 1px #f2a56c;border-radius:10px;padding:14px 16px;font-size:14px;color:#7a3300;margin:16px 0}
+.ls-cap{font-size:12px;color:var(--mute);margin-top:6px}
+.cs .lst{margin-bottom:10px}
+
+/* HOME 티저 */
+.hi-sec{background:var(--navy);color:#fff;padding-block:clamp(84px,10vw,144px)}
+.hi-sec .sec-head h2{color:#fff!important}
+.hi-sec .sec-head p{color:rgba(255,255,255,.72)}
+.hi-sec .slabel,.hi-sec .sidx{color:#ff9a52}
+.hi-ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.hi-ways a{display:flex;flex-direction:column;gap:8px;padding:26px 24px 24px;border:1px solid rgba(255,255,255,.18);border-radius:16px;transition:border-color .15s,background .15s}
+.hi-ways a:hover{border-color:var(--brand);background:rgba(255,255,255,.04)}
+.hi-ways .wi-en{color:#ff9a52}
+.hi-ways b{font-size:20px;font-weight:700;letter-spacing:-.03em}
+.hi-ways .d{color:rgba(255,255,255,.72);font-size:14.5px;line-height:1.6}
+.hi-ways .go{margin-top:auto;padding-top:10px;font-size:14px;font-weight:700}
+.hi-steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.22)}
+.hi-steps li{padding:16px 12px 0 0;font-family:var(--lat);font-weight:800;font-size:13px;letter-spacing:.08em}
+.hi-steps li span{display:block;color:#ff9a52;font-family:var(--serif);font-size:18px;letter-spacing:0;font-weight:600}
+.hi-steps li small{display:block;font-family:var(--kr);font-weight:500;font-size:13.5px;letter-spacing:0;color:rgba(255,255,255,.7);margin-top:2px}
+.hi-more{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px 28px}
+.hi-sec .tlink{color:#fff;text-decoration-color:rgba(255,255,255,.45)}
+
+@media (max-width:1100px){
+  .wi-ways,.hi-ways{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wi-ways a:nth-child(2){border-right:0}
+  .wi-ways a:nth-child(3){padding-left:0}
+  .wi-ways a:nth-child(n+3){border-top:1px solid var(--rule)}
+  .wsteps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:36px}
+  .wsteps li:nth-child(3) .dot:after{display:none}
+  .hi-steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}
+  .col-bb ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pz-flow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:20px}
+  .pz-flow li:nth-child(4){border-left:0;padding-left:0}
+  .mt-row{grid-template-columns:minmax(0,1fr) 32px minmax(0,1.3fr)}
+  .mt-row .mt-ref{grid-column:3}
+  .mt-row.mt-head>:last-child{display:none}
+}
+@media (max-width:900px){
+  .dbl,.pz,.pz-bottom,.col-bb,.col-vs,.col-goal,.ls-ps{grid-template-columns:1fr}
+  .dbl-core{min-height:190px}
+  .dbl-core:before,.dbl-core:after{left:50%;right:auto;width:2px;height:calc(50% - 74px);margin-left:-1px}
+  .dbl-core:before{top:4px}.dbl-core:after{top:auto;bottom:4px}
+  .dbl-ar{margin:0 0 0 -6px}
+  .dbl-ar.l{left:50%;top:4px;transform:rotate(45deg)}
+  .dbl-ar.r{left:50%;right:auto;top:auto;bottom:4px;transform:rotate(-135deg)}
+  .pz-hub{padding:28px 20px}
+  .pz-hub:before{left:50%;right:auto;top:0;bottom:0;border-top:0;border-left:2px dashed var(--brand)}
+  .pz-piece{max-width:320px}
+  .pz-piece:before{left:50%;top:-12px;margin:0 0 0 -12px}
+  .pz-piece:after{left:50%;right:auto;top:auto;bottom:-12px;margin:0 0 0 -12px}
+  .hub{grid-template-columns:1fr 1fr;gap:12px}
+  .hub>*{grid-row:auto!important;grid-column:auto!important}
+  .hub-ring,.hub-lines{display:none}
+  .hub-core{grid-column:1/-1!important;order:-1;justify-self:center;width:230px;margin-bottom:12px}
+  .hub-tag{grid-column:1/-1!important;order:-2;margin-bottom:8px}
+  .hub-node{max-width:none;height:100%;box-shadow:none}
+  .col-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .col-in div:last-child:nth-child(odd){grid-column:1/-1}
+  .col-in div:before,.col-in div:after{display:none}
+  .col-goal{margin-top:16px}
+  .lcards{grid-template-columns:1fr}
+  .wi-ex{grid-template-columns:1fr}
+  .biz li{grid-template-columns:1fr;gap:4px}
+  .biz .ar{display:none}
+  .biz .v:before{content:"→ ";color:var(--brand);font-weight:800}
+  .biz .e{justify-self:start}
+}
+@media (max-width:760px){
+  .wi-ways,.hi-ways{grid-template-columns:1fr}
+  .wi-ways a,.wi-ways a+a{padding:20px 0;border-right:0;border-top:1px solid var(--rule)}
+  .wi-ways a:first-child{border-top:0}
+  .wsteps{grid-template-columns:1fr;row-gap:0}
+  .wsteps li{padding:0 0 26px 74px;min-height:80px}
+  .wsteps .dot{position:absolute;left:0;top:0;margin:0}
+  .wsteps .dot:after{display:none}
+  .wsteps li:before{content:"";position:absolute;left:27px;top:54px;bottom:0;width:1.5px;background:rgba(245,100,0,.45)}
+  .wsteps li:last-child:before{display:none}
+  .hi-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hub{grid-template-columns:1fr}
+  .col-bb ol{grid-template-columns:1fr}
+  .col-in{grid-template-columns:1fr}
+  .pz-flow{grid-template-columns:1fr}
+  .pz-flow li+li{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
+  .pz-types{grid-template-columns:1fr}
+  .mt-row,.mt-row.mt-head{grid-template-columns:1fr;gap:10px}
+  .mt-row.mt-head{display:none}
+  .mt-ar{display:none}
+  .mt-row .mt-ref{grid-column:auto}
+  .ls-pt>div{grid-template-columns:1fr;gap:2px}
+  .pz-stats{grid-template-columns:1fr 1fr}
+}
 </style>
 </head>
 <body>
@@ -1964,6 +2242,7 @@ body{font-size:17px;color:var(--ink);background:#fff}
     <nav class="tabs" id="tabs" aria-label="주요 메뉴">
       <a href="#home" data-tab="home">HOME</a>
       <a href="#strengths" data-tab="strengths">월드비전 기업파트너십</a>
+      <a href="#impact" data-tab="impact">우리가 일하는 방식</a>
       <a href="#explore" data-tab="explore">협력 분야</a>
       <a href="#partners" data-tab="partners">파트너십 사례</a>
       <a href="#library" data-tab="library">자료실</a>
@@ -2517,11 +2796,13 @@ function vHome(){
     </div>
   </section>
 
+  ${impactHome()}
+
   ${mapSection()}
 
   <section class="hs-sec ivory" id="areas" aria-labelledby="areasH">
     <div class="wrap">
-      <div class="sec-head">${secLabel("05","Areas of Partnership")}<h2 id="areasH">관심 분야에서 시작하는<br>협력 사업</h2><p>영역별 사업과 실제 협력 사례를 함께 확인하고, 사업을 누르면 상세 내용으로 이동합니다.</p></div>
+      <div class="sec-head">${secLabel("06","Areas of Partnership")}<h2 id="areasH">관심 분야에서 시작하는<br>협력 사업</h2><p>영역별 사업과 실제 협력 사례를 함께 확인하고, 사업을 누르면 상세 내용으로 이동합니다.</p></div>
       <div class="guide3" aria-label="영역별 사업 안내">${[["dom","국내사업 안내"],["intl","국제사업 안내"],["cs","기후&amp;소셜임팩트 사업 안내"]].map(([k,t])=>`<a href="#explore" data-go-area="${k}"><span class="sidx">${AREAS[k].rn}</span><h3>${t}</h3><p>${AREAS[k].desc}</p><span class="tlink">${P.filter(p=>p.area===k).length}개 사업 보기 →</span></a>`).join("")}</div>
       <div class="areas3">${Object.entries(AREAS).map(areaBlock).join("")}</div>
     </div>
@@ -2529,7 +2810,7 @@ function vHome(){
 
   <section class="hs-sec" id="how" aria-labelledby="howH">
     <div class="wrap">
-      <div class="sec-head">${secLabel("06","How We Partner")}<h2 id="howH">상담부터 성과 공유까지<br>하나로 이어지는 과정</h2><p>구체적인 계획이 없어도 첫 상담에서 함께 방향을 찾습니다.</p></div>
+      <div class="sec-head">${secLabel("07","How We Partner")}<h2 id="howH">상담부터 성과 공유까지<br>하나로 이어지는 과정</h2><p>구체적인 계획이 없어도 첫 상담에서 함께 방향을 찾습니다.</p></div>
       <ol class="how6">${PROCESS.map((s,i)=>`<li><span class="sidx">${String(i+1).padStart(2,"0")}</span><b>${s.t}</b><span>${s.d}</span></li>`).join("")}</ol>
       <p class="src">기준: 월드비전 기업후원 소개 ‘참여 프로세스’ · <a class="tlink" href="#strengths" data-jump="process">단계별 주요 활동 보기 →</a></p>
     </div>
@@ -2573,7 +2854,7 @@ function footerHTML(){return `
   <footer class="site-foot"><div class="wrap">
     <div class="ft-brand"><img src="img/wv-logo.png" alt="World Vision"><p>월드비전 기업파트너십 · 기업사회공헌</p><p class="ft-tel">대표전화 02-2078-7000 · 상담시간 (월~금) 09:00 - 18:00</p></div>
     <nav class="ft-nav" aria-label="바닥글 메뉴">
-      <div><b>둘러보기</b><a href="#explore">협력 분야</a><a href="#partners">파트너십 사례</a><a href="#strengths">월드비전 기업파트너십</a><a href="#library">자료실</a></div>
+      <div><b>둘러보기</b><a href="#explore">협력 분야</a><a href="#partners">파트너십 사례</a><a href="#strengths">월드비전 기업파트너십</a><a href="#impact">우리가 일하는 방식</a><a href="#library">자료실</a></div>
       <div><b>협업 제안</b><a href="#test">맞춤형 방향 찾기</a><a href="#collab">협력 모델 설계</a><a href="#proposal">내 제안서</a><a href="#contact">문의하기</a></div>
       <div><b>월드비전 공식</b><a href="https://www.worldvision.or.kr" target="_blank" rel="noopener">월드비전 홈페이지 ↗</a><a href="${WV_INQUIRY}" target="_blank" rel="noopener">기업후원 소개 ↗</a></div>
     </nav>
@@ -2674,6 +2955,7 @@ function vPartners(){
     <h1>파트너십 사례</h1>
     <p class="pc-lead">기업의 자원과 월드비전의 현장 전문성이 만나 만들어낸 변화.</p>
     <p>국내사업, 국제개발협력, 기후·소셜임팩트, 긴급구호까지. 다양한 기업과 함께 만들어 온 실제 파트너십을 소개합니다.</p>
+    <p style="margin-top:18px"><a class="tlink" href="#partners" data-scroll="local-cases">지역에서 시작한 로컬 임팩트 사례 ${LOCAL.length}건 보기 ↓</a></p>
   </div></section>
   <div class="wrap" style="padding-block:8px 100px">
     <div class="filterbar2" role="group" aria-label="영역 선택">
@@ -2691,6 +2973,12 @@ function vPartners(){
         </div>
       </article>`}).join("")}</div>
     <p class="src">출처: 월드비전 파트너십 페이지 협력 사례 (wvcsr.github.io)</p>
+
+    <section class="lc-part wi-sec" id="local-cases" aria-labelledby="lcH">
+      <div class="sec-head"><div class="label">Local impact cases</div><h2 id="lcH">지역에서 시작한<br><em>새로운 협력 모델</em></h2><p>기업 · 지자체 · 공공기관 · 사회적기업이 함께 지역의 문제를 풀어 온 사례입니다. 운영 중인 사업과 제안 단계의 모델을 구분해 표시합니다.</p></div>
+      ${localCards()}
+      <p class="sec-more"><a class="tlink" href="#impact">이 사례들을 만든 월드비전의 일하는 방식 보기 →</a></p>
+    </section>
 
     <div class="sec-head hl-head" style="margin-top:96px"><div class="label">Highlight</div><h2>WV CSR HIGHLIGHT</h2></div>
     <div class="scenes">
@@ -4118,7 +4406,7 @@ function mapSection(o={}){
   const head=o.str?`<div class="sec-head"><div class="label">Where We Work</div><h2 id="whereH">전 세계와 전국을 잇는<br><em>월드비전의 네트워크</em></h2><p>월드비전은 국내외 다양한 지역에서 아동과 지역사회의 필요에 맞는 변화를 만들어 갑니다. 지도를 통해 사업 현장을 살펴보세요.</p></div>
       <dl class="wm-net">${WM_NET.map(([n,l,d])=>`<div><dd>${n}</dd><dt>${l}</dt><p>${d}</p></div>`).join("")}</dl>
       <p class="src wm-net-src">출처: 2026 통합제안서 · 월드비전 기업파트너십 페이지 · 월드비전 국내사업장 안내</p>`
-    :`<div class="sec-head">${secLabel("04","Where We Work")}<h2 id="whereH">전국과 세계를 잇는<br>월드비전의 현장</h2><p>월드비전은 국내외 다양한 지역에서 아동과 지역사회의 필요에 맞는 변화를 만들어 갑니다. 지도를 통해 사업 현장을 살펴보세요.</p></div>`;
+    :`<div class="sec-head">${secLabel("05","Where We Work")}<h2 id="whereH">전국과 세계를 잇는<br>월드비전의 현장</h2><p>월드비전은 국내외 다양한 지역에서 아동과 지역사회의 필요에 맞는 변화를 만들어 갑니다. 지도를 통해 사업 현장을 살펴보세요.</p></div>`;
   return `<section class="${o.str?"sec ivory":"hs-sec"}" id="${o.str?"s-where":"where"}" aria-labelledby="whereH">
     <div class="wrap">
       ${head}
@@ -4303,6 +4591,277 @@ if(wmOK()){
   ["mouseout","focusout"].forEach(n=>document.addEventListener(n,e=>{if(e.target.closest&&e.target.closest("#wm [data-wm-id],#wm [data-wm-pin]"))wmTip(null)}));
 }
 
+/* ===================== 우리가 일하는 방식 (How We Create Impact) · #impact =====================
+   로컬 사례 출처: LOCAL, BUT IMPACTFUL(2026.11, wvksunny-pixel.github.io/local_porject) · 월드비전 기후&소셜임팩트팀 발표(2026.9)
+   · 「해방프로젝트 임팩트리포트」(2025) · 월드비전 기업후원 소식(2026.11) · 언론 보도(2026.8) · 전통시장 AI 상생 솔루션 제안서
+   오렌지퍼즐 수치: 2026 통합제안서 III-2 SOCIAL IMPACT 특화사업.  상태: run=운영 중, done=완료, prop=제안 단계(운영 사업으로 표현 금지) */
+const WI_WAYS=[
+ ["wi-double","01","Double Impact","더블 임팩트","하나의 사업으로 사회문제 해결과 아동·청소년의 삶의 변화를 함께 만듭니다."],
+ ["wi-puzzle","02","Orange Puzzle","혁신 파트너 발굴과 연결","오렌지퍼즐로 혁신 솔루션을 가진 파트너를 찾아 기업의 과제와 연결합니다."],
+ ["wi-local","03","Local Impact","지역사회 기반 협력","기업의 사업장과 임직원이 있는 지역의 문제에서 출발해, 지역 안에서 해결책을 만듭니다."],
+ ["wi-collective","04","Collective Impact","함께 만드는 사회적 변화","월드비전이 중추지원조직으로 여러 주체의 협력을 설계하고 조율합니다."]
+];
+const WI_STEPS=[
+ ["Discover","문제 발견","지역과 현장의 사회문제, 기업의 니즈와 해결 가능성을 파악합니다."],
+ ["Design","솔루션 설계","문제를 해결할 수 있는 사업 모델과 구체적인 실행 방안을 설계합니다."],
+ ["Connect","파트너 연결","기업, 지자체, 공공기관, 오렌지퍼즐 파트너와 전문기관을 발굴하고 연결합니다."],
+ ["Execute","공동 실행","파트너별 역할과 자원을 조율하고 현장에서 공동사업을 실행합니다."],
+ ["Measure","성과 측정","산출물뿐 아니라 실제 사회적 변화와 아동의 삶에 미친 영향을 확인합니다."],
+ ["Scale & Sustain","지속가능성과 확산","성과가 확인된 모델을 지역사회에 정착시키고 다른 지역과 사업으로 확장합니다."]
+];
+const LST={run:"운영 중",done:"완료",prop:"제안 단계"};
+const LOCAL=[
+ {id:"l1",no:"01",t:"농촌창업도약+",st:"run",stl:"운영 중 · 1기",meta:"2026~2029 · 기수별 운영",
+  img:"img/local/rural-startup-networking.jpg",cap:"1기 네트워킹 데이 (2026.8) ⓒ월드비전",
+  lead:"지역 창업기업의 제품 개발부터 유통과 판로까지 지원하는 지역경제 활성화 모델",
+  msg:"지역의 가능성을 발견하고, 기업의 비즈니스 역량을 연결해 실제 시장과 성장의 기회를 만듭니다.",
+  ways:["Local Impact","Collective Impact"],
+  core:["농촌 창업기업 발굴","상품 개발 및 멘토링","유통 및 판로 지원","정부 · 기업 · 전문기관 · 월드비전의 협력"],
+  problem:"좋은 농산물과 아이디어가 있어도 시장에 닿지 못하면 지역의 사업이 되지 못합니다.",
+  solution:"농림축산식품부 경진대회로 농촌 창업기업을 선발하고, 멘토링과 시제품 개발을 거쳐 유통과 판로까지 단계별로 지원합니다.",
+  stats:[["15곳","1기 농촌 창업기업"],["4년","2026~2029 기수별 운영"],["5개","함께한 기관"]],
+  partners:[["농림축산식품부","정부","유망 기업 발굴"],["현대백화점그룹","기업","상품 개발 · 위생 관리 · 유통 · 판로"],["사회적협동조합 멘토리","사회적경제조직","인큐베이팅 · 정기 멘토링"],["한국식품산업클러스터진흥원","공공기관","시제품 제작실 · 판로 입점"],["월드비전","WV","공동 기획 · 전문 멘토단 구성 · 성과 관리 · 전체 PM"]],
+  ifyou:"유통·식품 기업이라면, 판로와 상품 개발 노하우가 지역 창업기업의 첫 매출이 됩니다.",
+  src:"월드비전 기후&소셜임팩트팀 발표(2026.9) · 언론 보도(미디어펜·크리스천투데이, 2026.8)",
+  memo:"1기 운영 중인 사업입니다. 성과(매출·판로 입점 등)는 아직 확정 수치가 없으니 언급하지 않습니다."},
+ {id:"l2",no:"02",t:"세상에서 가장 안전한 목욕탕",st:"done",stl:"시즌1 완료",meta:"경기 안성시 일죽면",
+  img:"img/local/iljuk-after.jpg",cap:"리모델링 후 일죽 목욕탕 ⓒ월드비전",
+  lead:"지역의 노후 목욕탕을 주민 건강과 돌봄의 거점으로 전환한 사례",
+  msg:"지역에 이미 존재하는 공간과 자원을 활용해 새로운 사회적 가치를 만듭니다.",
+  ways:["Local Impact","Collective Impact"],
+  core:["지역의 노후 생활 인프라 문제 발견","공간 리모델링 및 안전환경 개선","주민 건강리더 양성","지역사회 돌봄 구조 형성"],
+  problem:"1997년에 지어진 뒤 27년간 리모델링이 없던 목욕탕. 이용자의 80%가 65세 이상이었고, 미끄러운 바닥이 실제 위험이었습니다.",
+  solution:"새로 짓지 않고, 고령 주민이 매일 찾는 공간에서 돌봄을 시작했습니다. 공간을 바꾸고, 주민 건강리더가 이웃을 살피는 구조를 만들었습니다.",
+  stats:[["10.7% → 1.2%","낙상 경험률"],["3.17배","SROI"],["27명","주민 건강리더 ‘일죽동친’"]],
+  statNote:"외부 기관(한국사회가치평가·한양대학교) 3개년 측정 결과",
+  gal:[["img/local/iljuk-before.jpg","Before · 리모델링 전"],["img/local/iljuk-after.jpg","After · 리모델링 후"]],
+  partners:[["안성시 · 일죽면","지자체","공간 · 행정 · 시설 승인"],["이노션","기업","디자인 · 브랜딩 · 기금"],["지역 의료복지사회적협동조합","사회적경제조직","건강 · 돌봄 · 주민 조직화"],["한국사회가치평가 · 한양대학교","전문 평가기관","외부 성과 검증"],["월드비전","WV","문제 정의 · 기관 연결 · 취약계층 연계 · 전체 PM"]],
+  pnote:"총 10개 기관이 참여했으며, 주요 기관을 표시했습니다.",
+  ifyou:"디자인·건설·공간 전문 기업이라면, 지역의 낡은 생활시설이 다시 쓰이는 공간이 됩니다.",
+  src:"월드비전 기후&소셜임팩트팀 발표(2026.9) · 외부 기관 성과 측정",
+  memo:"시즌1 완료 사례. 성과 수치 3개는 외부 기관 3개년 측정 결과로만 인용합니다."},
+ {id:"l3",no:"03",t:"진도군 트윈세대 해방프로젝트",st:"done",stl:"2025 완료 · 2026 확대",meta:"전남 진도군 · 2025.4~7",
+  img:"img/local/haebang-group.webp",cap:"해방프로젝트 참여 학생들 ⓒ월드비전",
+  lead:"지역 청소년의 경험 격차와 이동의 제약을 해결한 사례",
+  msg:"지역과 환경에 따른 경험의 격차를 줄이고 아이들의 가능성을 확장합니다.",
+  ways:["Double Impact","Collective Impact"],
+  core:["지역 청소년의 경험 빈곤 문제 발견","이동성과 새로운 경험 기회 제공","진로 탐색 및 자기효능감 향상","기업 · 교육기관 · 지역기관 협력"],
+  problem:"진로 정보와 직업체험 기회가 적은 인구감소지역에서는 아이들이 만날 수 있는 사람과 직업이 한정됩니다. 이동의 제약이 곧 경험의 제약이 됩니다.",
+  solution:"진도 군내중학교 학생 29명이 ‘해방자전거’로 이동의 장벽을 넘고, 서울의 기업과 기관 현장에서 다양한 직업인을 만나는 프로그램에 참여했습니다.",
+  stats:[["29명","군내중학교 참여 학생"],["+15.3%","자기효능감 변화"],["+16.6%","진로 인식 변화"]],
+  statNote:"출처: 「해방프로젝트 임팩트리포트」(2025)",
+  next:"파일럿의 성과를 바탕으로, 2026년에는 아모레퍼시픽 후원으로 진도 석교중학교 학생 27명이 참여하는 진로탐색 프로그램 ‘밋유어뷰티(Meet Your Beauty)’로 확대되어 진행 중입니다.",
+  partners:[["오리진디자인","소셜파트너","프로그램 기획 · 운영"],["아모레퍼시픽","기업","기업 현장 체험 · 2026 확대 사업 후원"],["진도교육지원청","교육기관","지역 학교와의 협력"],["서울용산경찰서","공공기관","서울 활동 안전교육 · 이동 지원"],["월드비전","WV","사업 기획 · 협력 체계 구축 · 운영"]],
+  ifyou:"작은 파일럿도 기업이 함께하면 정식 사업으로 자랍니다. 일터를 열고 임직원이 멘토가 되는 것에서 시작할 수 있습니다.",
+  src:"「해방프로젝트 임팩트리포트」(2025) · 월드비전 기업후원 소식(2026.11)",
+  memo:"2025 해방프로젝트는 완료, 2026 MYB는 진행 중(성과 미확정). 아동 사진은 기존 공개 페이지에 사용한 사진만 사용했습니다."},
+ {id:"l4",no:"04",t:"전통시장 AI 상생 솔루션",st:"prop",stl:"제안 단계 · 파트너 모집",meta:"신규 제안 모델",
+  img:"img/local/market-jumunjin.jpg",cap:"참고 이미지 · 주문진전통시장. 사진 Mobius6, Wikimedia Commons, CC BY-SA 4.0",ref:1,
+  lead:"지역 전통시장의 디지털 전환과 아동 돌봄을 연결하는 신규 제안 모델",
+  msg:"하나의 지역 문제를 해결하는 과정에서 지역경제 활성화와 아동의 건강한 성장을 동시에 만들어갑니다.",
+  ways:["Double Impact","Orange Puzzle","Local Impact","Collective Impact"],
+  core:["전통시장 소상공인 AI 활용 역량 강화","AI 진단 및 교육 · 코칭","시장 유휴공간의 커뮤니티 허브화","아동 식사 바우처와 전통시장 연결","지역 상권 활성화와 아동 돌봄의 통합"],
+  problem:"전통시장 소상공인은 빠른 기술 변화를 따라가기 어렵고, 시장은 지역 공동체의 거점 역할을 잃어 가고 있습니다.",
+  solution:"상인의 AI 전환을 돕고, 시장의 유휴 공간을 교류의 거점으로 바꾸고, 아이들의 식사 바우처를 시장에서 쓰도록 연결합니다. 상인의 성장과 아이들의 돌봄이 한 시장 안에서 이어지도록 설계했습니다.",
+  pillars:[["AI 전환","1:1 진단 → 교육·코칭 → 성과 측정"],["커뮤니티 허브","시장 유휴 공간을 교육과 교류의 거점으로"],["아이들의 식탁","아동 식사 바우처를 전통시장에서 사용"]],
+  partners:[["기업 파트너 (모집 중)","기업","사업 재원 · 결제·금융 인프라 · 캠페인"],["유디임팩트","AI 솔루션 기업","상인 AI 진단 · 교육 · 코칭"],["행정안전부 · 지자체 · 상인회","정부 · 공공","상인 참여 · 공공서비스 연계"],["월드비전","WV","협력 구조 설계 · 커뮤니티 허브 · 아동 영양 지원 · 성과 관리"]],
+  pnote:"제안 기준의 협력 구조이며, 참여 기업과 지역이 정해지면 함께 다시 설계합니다.",
+  ifyou:"금융·결제·플랫폼·IT 기업이라면, 결제 인프라와 디지털 역량이 시장의 매출과 아이들의 식사로 이어집니다.",
+  src:"전통시장 AI 상생 솔루션 제안서 · LOCAL, BUT IMPACTFUL(2026.11)",
+  memo:"제안 단계 모델 — 운영 중인 사업으로 소개하지 않습니다. 기존 제안 대상 기업명과 예산은 공개하지 않습니다."}
+];
+const localById=Object.fromEntries(LOCAL.map(l=>[l.id,l]));
+const lst=l=>`<span class="lst ${l.st}">${l.stl}</span>`;
+function localCards(){
+  return `<div class="lc-legend"><span>사업 상태</span>${Object.entries(LST).map(([k,t])=>`<span class="lst ${k}">${t}</span>`).join("")}</div>
+  <div class="lcards">${LOCAL.map(l=>`
+    <article class="lcard ${l.st}">
+      <button class="lc-ph" data-local="${l.id}" aria-label="${esc(l.t)} 사례 자세히 보기"><img src="${l.img}" alt="" loading="lazy">${lst(l)}${l.ref?`<span class="lc-ref">참고 이미지</span>`:""}</button>
+      <div class="lc-b">
+        <div class="lc-no">CASE ${l.no}<span>${l.meta}</span></div>
+        <h3>${l.t}</h3>
+        <p class="lc-msg">${l.lead}</p>
+        <div class="lc-tags">${l.ways.map(w=>`<span>${w}</span>`).join("")}</div>
+        <p class="lc-pt"><b>협력</b>${l.partners.map(p=>esc(p[0])).join(" · ")}</p>
+        <div class="lc-f"><button class="btn sm" data-local="${l.id}">${l.st==="prop"?"제안 모델 보기":"사례 자세히 보기"} →</button></div>
+      </div>
+    </article>`).join("")}</div>`;
+}
+function openLocal(id){
+  const l=localById[id]; if(!l)return;
+  $("#modalBody").innerHTML=`<div class="cs">
+    <div class="cs-ph"><img src="${l.img}" alt=""></div><p class="ls-cap">${esc(l.cap)}</p>
+    <div class="eyebrow">로컬 임팩트 사례 · CASE ${l.no}</div>
+    ${lst(l)}
+    <h2>${esc(l.t)}</h2>
+    <p class="cs-t">${esc(l.msg)}</p>
+    ${l.st==="prop"?`<p class="ls-warn"><b>제안 단계의 모델입니다.</b> 현재 운영 중인 사업이 아니며, 함께할 기업과 지역을 찾고 있습니다. 협력 구조는 제안 기준이며 확정 시 달라질 수 있습니다.</p>`:""}
+    <dl class="cs-meta">
+      <div><dt>${l.st==="prop"?"단계":"기간 · 지역"}</dt><dd>${esc(l.meta)}</dd></div>
+      <div><dt>사업 개요</dt><dd>${esc(l.lead)}</dd></div>
+      <div><dt>적용 방법론</dt><dd>${l.ways.join(" · ")}</dd></div>
+    </dl>
+    <section><h3>핵심 내용</h3><ul class="ls-core">${l.core.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></section>
+    <section><h3>문제와 해결</h3><div class="ls-ps"><div><small>Problem</small><p>${esc(l.problem)}</p></div><div><small>${l.st==="prop"?"Proposed solution":"Solution"}</small><p>${esc(l.solution)}</p></div></div></section>
+    ${l.pillars?`<section><h3>세 가지를 함께</h3><div class="cs-stats">${l.pillars.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div></section>`:""}
+    ${l.stats?`<section><h3>${l.st==="run"?"운영 규모":"주요 성과"}</h3><div class="cs-stats">${l.stats.map(([n,t])=>`<div><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("")}</div>${l.statNote?`<p class="cs-note">${esc(l.statNote)}</p>`:""}</section>`:""}
+    ${l.next?`<section><h3>이후 확대</h3><p>${esc(l.next)}</p></section>`:""}
+    ${l.gal?`<section><h3>공간의 변화</h3><div class="cs-gal">${l.gal.map(([f,c])=>`<figure><img src="${f}" alt="" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join("")}</div></section>`:""}
+    <section><h3>협력 주체별 역할</h3><div class="ls-pt">${l.partners.map(([n,k,r])=>`<div class="${k==="WV"?"wv":""}"><b>${esc(n)}<small>${k==="WV"?"중추지원조직":esc(k)}</small></b><span>${esc(r)}</span></div>`).join("")}</div>${l.pnote?`<p class="cs-note">${esc(l.pnote)}</p>`:""}</section>
+    <section><h3>기업이 함께한다면</h3><p>${esc(l.ifyou)}</p></section>
+    <div class="memo-inline memo-only"><b>INTERNAL · 발표 메모</b>${esc(l.memo)}</div>
+    <p class="cs-next"><a class="btn brand" href="#contact" data-close>${l.st==="prop"?"이 모델 함께 논의하기":"비슷한 협력 제안하기"} →</a> <a class="tlink" href="#impact" data-close data-jump="wi-process">월드비전의 추진 프로세스 보기</a></p>
+    <p class="src">출처: ${esc(l.src)}</p>
+  </div>`;
+  modalShow(true);
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-local]");if(b){openLocal(b.dataset.local)}});
+
+const WI_MATCH=[
+ ["제조기술 · 생산 역량","Manufacturing",["지역 청소년 기술교육","안전한 생활환경 조성"],[["p","infra"],["p","dream"]]],
+ ["모빌리티 · 이동 관련 기술","Mobility",["교통약자 이동권","지역 청소년 이동 기회 확대"],[["c","c5"],["l","l3"]]],
+ ["IT · 디지털 기술","Digital",["교육격차 해소","지역 디지털 전환"],[["p","edu"],["l","l4"]]],
+ ["공급망 · 물류 역량","Supply chain",["취약계층 지원","지역경제 활성화"],[["p","meal"],["p","relief-kr"],["l","l1"]]],
+ ["임직원 전문성","People",["진로교육","멘토링","지역사회 참여"],[["p","volunteer"],["p","dream"]]]
+];
+function wiRef([k,id]){
+  if(k==="p"){const p=byId[id];return p?`<a class="tref" href="#p-${p.id}">${p.code} · ${p.t}</a>`:""}
+  if(k==="c"){const c=CASES.find(x=>x.id===id);return c?`<button class="tref" data-case="${c.id}">${esc(c.co)} · ${esc(c.t)}<em>파트너십 사례</em></button>`:""}
+  const l=localById[id];return l?`<button class="tref" data-local="${l.id}">${l.t}<em>${l.st==="prop"?"제안 모델":"로컬 사례"}</em></button>`:"";
+}
+const WI_BIZ=[["제조기업의 기술력","지역 청소년 기술교육 및 진로체험"],["유통기업의 네트워크","지역 창업기업 판로 확대","l1"],["IT기업의 기술력","지역 소상공인 디지털 전환","l4"],["건설 · 공간 전문성","지역 복지시설 및 아동친화 공간 조성","l2"],["임직원의 전문성","지역 청소년 멘토링 및 교육 기회 확대","l3"]];
+
+function vImpact(){
+  return `
+  <section class="phead2 wi-hero"><div class="wrap">
+    <div class="h-label">HOW WE CREATE IMPACT</div>
+    <h1>우리는 이렇게 <br><em>사회적 가치</em>를 만듭니다.</h1>
+    <p class="wi-key">월드비전은 기업의 자원과 사회의 필요를 연결해, 새로운 사회문제 해결 모델을 만드는 임팩트 파트너입니다.</p>
+    <p>사회문제는 하나의 기관이나 기업만의 노력으로 해결할 수 없습니다. 월드비전은 현장에서 문제를 발견하고, 기업의 전문성과 공공의 자원, 사회적기업의 혁신적인 솔루션을 연결합니다. 각자의 강점이 하나의 해결책이 되도록 설계하고, 사업의 실행부터 성과 측정, 지속가능한 확산까지 함께합니다.</p>
+    <nav class="wi-ways" aria-label="4가지 핵심 방법론">${WI_WAYS.map(([id,n,en,kr,d])=>`<a href="#impact" data-scroll="${id}"><span class="sidx">${n}</span><span class="wi-en">${en}</span><b>${kr}</b><span class="d">${d}</span></a>`).join("")}</nav>
+    <div class="memo-inline memo-only"><b>INTERNAL · 발표 흐름</b>4가지 방법론 → 6단계 추진 프로세스 → 기업 역량 연결 → 로컬 사례 순서로 설명합니다. 특정 기업(예: 제조·모빌리티 기업)을 위한 사업은 확정된 것이 아니므로 ‘공동 기획 방향’으로만 제시합니다. 전통시장 AI 상생 솔루션은 제안 단계입니다.</div>
+  </div></section>
+  <nav class="anav" aria-label="우리가 일하는 방식 바로가기"><div class="wrap">
+    <a href="#impact" data-scroll="wi-double">Double Impact</a><a href="#impact" data-scroll="wi-puzzle">Orange Puzzle</a><a href="#impact" data-scroll="wi-local">Local Impact</a><a href="#impact" data-scroll="wi-collective">Collective Impact</a><a href="#impact" data-scroll="wi-process">6단계 추진 프로세스</a><a href="#impact" data-scroll="wi-match">기업 역량 연결</a><a href="#impact" data-scroll="wi-cases">로컬 임팩트 사례</a>
+  </div></nav>
+
+  <section class="sec wi-sec" id="wi-double" aria-labelledby="wiDoubleH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">01 · Double Impact</div><h2 id="wiDoubleH">하나의 사업으로<br><em>두 가지 변화</em>를 만듭니다.</h2><p>사회문제 해결 자체에 그치지 않고, 그 변화가 아동과 청소년의 삶의 질 향상으로 이어지도록 사업을 설계합니다. 단순한 후원 성과가 아니라, 문제 해결과 삶의 변화가 함께 만들어지는 구조입니다.</p></div>
+      <div class="dbl" role="group" aria-label="더블 임팩트 구조: 하나의 사업이 사회문제 해결과 아동·청소년의 삶의 변화로 이어집니다">
+        <div class="dbl-side l"><span class="wi-en">Impact 1</span><h3>사회문제 해결</h3><ol><li><i>a</i>지역문제 해결</li><li><i>b</i>기후위기 대응</li><li><i>c</i>지역경제 활성화</li></ol></div>
+        <div class="dbl-core" aria-hidden="true"><span class="dbl-ar l"></span><div class="dbl-hub"><small>ONE PROJECT</small><b>하나의<br>사업</b></div><span class="dbl-ar r"></span></div>
+        <div class="dbl-side r"><span class="wi-en">Impact 2</span><h3>아동·청소년의 삶의 변화</h3><ol><li><i>a</i>아동의 성장 기회 확대</li><li><i>b</i>취약계층의 생활환경 개선</li><li><i>c</i>아동·청소년의 미래 기회 확대</li></ol></div>
+      </div>
+      <p class="dbl-eq"><span>사회적 가치</span><i>+</i><span>실질적인 삶의 변화</span><i>=</i><em>DOUBLE IMPACT</em></p>
+      <div class="wi-ex">
+        <button data-local="l3"><small>완료 사례 · 진도군</small><b>해방프로젝트</b><span>인구감소지역의 이동 제약 해소 + 청소년의 자기효능감·진로 인식 향상</span></button>
+        <button data-local="l4"><small>제안 모델</small><b>전통시장 AI 상생 솔루션</b><span>전통시장 소상공인의 디지털 전환 + 아이들의 건강한 식탁</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ivory wi-sec" id="wi-puzzle" aria-labelledby="wiPuzzleH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">02 · Orange Puzzle</div><h2 id="wiPuzzleH">새로운 문제에는<br><em>새로운 해결자</em>가 필요합니다.</h2><p>월드비전은 파트너십 플랫폼 ‘오렌지퍼즐’을 통해 사회문제를 해결할 혁신적인 아이디어와 솔루션을 가진 파트너를 발굴하고, 기업의 사회공헌 과제와 연결합니다.</p></div>
+      <div class="pz">
+        <div class="pz-col pz-need"><span class="wi-en">Company</span><h3>기업의 사회공헌 과제</h3><ul><li>풀고 싶은 사회문제</li><li>사업장이 있는 지역의 필요</li><li>활용할 수 있는 기술 · 자원</li><li>임직원 참여 방식</li></ul></div>
+        <div class="pz-hub"><div class="pz-piece"><small>PARTNERSHIP PLATFORM</small><b>ORANGE PUZZLE</b><span>오렌지퍼즐</span><ul><li>발굴</li><li>매칭</li><li>공동 기획</li><li>확장</li></ul></div></div>
+        <div class="pz-col"><span class="wi-en">Social partners</span><h3>혁신 솔루션을 가진 파트너</h3><ul class="pz-types"><li>사회적기업 · 사회적경제조직</li><li>소셜벤처 · 스타트업</li><li>비영리단체 · 전문기관</li><li>기술 기반 혁신기업</li><li>분야별 전문성을 가진 기관과 전문가</li></ul></div>
+      </div>
+      <ol class="pz-flow" aria-label="오렌지퍼즐의 역할">${[["혁신 파트너 발굴","사회문제 해결을 위한 혁신 파트너를 찾습니다."],["협력 기회 확대","공모와 네트워킹으로 새로운 협력 기회를 넓힙니다."],["과제 · 솔루션 매칭","기업의 사회공헌 과제와 소셜파트너의 솔루션을 연결합니다."],["공동사업 기획","월드비전과 파트너가 함께 사업을 기획합니다."],["확장 · 지속","검증된 모델을 확장하고 지속가능한 협력 구조를 만듭니다."]].map(([t,d],i)=>`<li><span class="sidx">${String(i+1).padStart(2,"0")}</span><b>${t}</b><span>${d}</span></li>`).join("")}</ol>
+      <div class="pz-bottom">
+        <blockquote class="pz-quote">월드비전이 모든 솔루션을 직접 만드는 것이 아닙니다. 문제를 가장 잘 해결할 수 있는 파트너를 찾아 연결하고, 함께 실행하는 것이 우리의 방식입니다.</blockquote>
+        <dl class="pz-stats"><div><dd>38개</dd><dt>오렌지퍼즐 파트너 (2023-2025)</dt></div><div><dd>80억 9,229만원</dd><dt>오렌지퍼즐 사업 규모 (2023-2025 누적)</dt></div><p class="src pz-src">출처: 2026 통합제안서 · <a class="tlink" href="#p-social">SOCIAL IMPACT 특화사업 보기 →</a></p></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wi-sec" id="wi-local" aria-labelledby="wiLocalH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">03 · Local Impact</div><h2 id="wiLocalH">지역의 문제를 발견하고,<br><em>지역 안에서</em> 해결책을 만듭니다.</h2><p>기업의 사업장과 공장이 있는 지역, 임직원이 살아가는 지역, 지역사회가 필요로 하는 문제를 출발점으로 삼습니다. 각 주체의 강점을 월드비전이 하나의 구조로 엮습니다.</p></div>
+      <div class="hub" role="group" aria-label="월드비전 중심의 협력 구조도">
+        <div class="hub-ring" aria-hidden="true"></div>
+        <svg class="hub-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="50" y1="50" x2="50" y2="14"/><line x1="50" y1="50" x2="16" y2="50"/><line x1="50" y1="50" x2="84" y2="50"/><line x1="50" y1="50" x2="50" y2="86"/></svg>
+        <div class="hub-tag"><span class="wi-en">Local community</span><b>지역사회 · 아동과 청소년</b><p>모든 협력은 지역의 변화와 아이들의 삶을 향합니다.</p></div>
+        <div class="hub-node t"><span class="wi-en">Company</span><h4>기업</h4><p>재원 · 기술 · 생산시설 · 유통망 · 임직원 전문성</p></div>
+        <div class="hub-node l"><span class="wi-en">Public sector</span><h4>지자체 · 공공기관</h4><p>정책 · 행정 · 공공 인프라 · 지역 네트워크</p></div>
+        <div class="hub-core"><img src="img/wv-logo-white.png" alt=""><b>월드비전</b><p>사업 기획 · 파트너 연결 · 사업 운영 · 성과 측정 · 전체 조율</p></div>
+        <div class="hub-node r"><span class="wi-en">Social innovator</span><h4>사회적기업 · 소셜벤처</h4><p>혁신 솔루션 · 기술 · 서비스 · 실행 전문성</p></div>
+        <div class="hub-node b"><span class="wi-en">Local partner</span><h4>지역기관</h4><p>현장 문제 발굴 · 대상자 연계 · 지역사회 이해</p></div>
+      </div>
+      <div class="biz-h"><h3>기업의 업종과 강점을 지역의 문제에 연결합니다</h3><span class="src" style="margin:0">예시 · 관련 사례가 있는 항목은 사례로 연결됩니다</span></div>
+      <ul class="biz">${WI_BIZ.map(([k,v,l])=>`<li><span class="k">${k}</span><span class="ar" aria-hidden="true">→</span><span class="v">${v}</span><span class="e">${l?wiRef(["l",l]):""}</span></li>`).join("")}</ul>
+    </div>
+  </section>
+
+  <section class="sec ivory wi-sec" id="wi-collective" aria-labelledby="wiColH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">04 · Collective Impact</div><h2 id="wiColH">각자의 전문성이 모일 때<br><em>더 큰 변화</em>가 만들어집니다.</h2><p>단순히 여러 기관이 참여하는 사업이 아니라, 각각의 전문성과 자원이 하나의 공동 목표를 향해 움직이는 구조입니다. 월드비전은 이 협력 구조를 설계하고 조율하는 중추지원조직 역할을 맡습니다.</p></div>
+      <div class="col-in">${[["기업","재원 · 기술 · 임직원"],["지자체 · 공공기관","정책 · 행정 · 인프라"],["사회적기업 · 소셜벤처","혁신 솔루션"],["지역기관","현장 · 대상자 연계"],["전문 · 평가기관","전문성 · 성과 검증"]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join("")}</div>
+      <div class="col-goal"><div><span class="wi-en">Common goal</span><b>하나의 공동 목표</b></div><p>사회문제 해결과 아동·청소년의 삶의 변화, 그리고 지역에 남는 지속가능한 모델</p></div>
+      <div class="col-bb">
+        <div><span class="wi-en">Backbone organization</span><h3>월드비전의 역할</h3><p>협력의 시작부터 확산까지, 파트너가 같은 방향으로 움직이도록 구조를 설계하고 조율합니다.</p></div>
+        <ol>${["사회문제 정의 및 현장 수요 분석","적합한 기업 · 지자체 · 공공기관 · 사회적기업 발굴","파트너별 역할과 자원 매칭","공동사업 기획 및 실행","임팩트 측정과 성과 관리","사업 모델의 지속가능성 확보 및 확산"].map((t,i)=>`<li><span class="sidx">${String(i+1).padStart(2,"0")}</span>${t}</li>`).join("")}</ol>
+      </div>
+      <div class="col-vs"><div><small>단순 참여형 협력</small><p>여러 기관이 각자의 활동을 나란히 진행합니다.</p></div><div class="on"><small>콜렉티브 임팩트</small><p>공동 목표 아래 역할과 자원을 나누고, 성과를 함께 측정합니다. 예: <button class="tref" data-local="l2">세상에서 가장 안전한 목욕탕 (10개 기관 협력)</button></p></div></div>
+    </div>
+  </section>
+
+  <section class="sec wi-sec" id="wi-process" aria-labelledby="wiProcH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">Our process</div><h2 id="wiProcH">문제 발견부터 확산까지,<br><em>6단계</em>로 함께합니다.</h2><p>4가지 방법론은 아래의 추진 과정 안에서 작동합니다. 기업은 어느 단계에서든 참여할 수 있고, 처음부터 함께 설계할수록 기업의 강점이 사업에 깊이 반영됩니다.</p></div>
+      <ol class="wsteps">${WI_STEPS.map(([en,kr,d],i)=>`<li><div class="dot"><b>${i+1}</b></div><span class="wi-en">${en}</span><h3>${kr}</h3><p>${d}</p></li>`).join("")}</ol>
+      <p class="wloop"><i aria-hidden="true">↻</i>확산된 모델은 다른 지역의 새로운 문제 발견(Discover)으로 다시 이어집니다.</p>
+      <p class="src">기업 후원 참여 절차(상담 → 협약 → 성과 공유)는 <a class="tlink" href="#strengths" data-jump="process">참여 프로세스</a>에서 확인할 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="sec ivory wi-sec" id="wi-match" aria-labelledby="wiMatchH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">Your strengths, society's needs</div><h2 id="wiMatchH">기업이 잘하는 일이<br><em>사회에 꼭 필요한 일</em>이 될 수 있습니다.</h2><p>기업이 사업비를 후원하는 것을 넘어, 보유한 핵심 역량으로 사회문제 해결에 직접 참여할 수 있습니다. 제조·기술 기반 기업의 역량이 연결될 수 있는 방향을 정리했습니다.</p></div>
+      <div class="mt">
+        <div class="mt-row mt-head" aria-hidden="true"><span>기업의 핵심 역량</span><span></span><span>연결할 수 있는 사회문제 영역</span><span>참고할 수 있는 사업 · 사례</span></div>
+        ${WI_MATCH.map(([cap,en,soc,refs])=>`<div class="mt-row"><div class="mt-cap"><span class="wi-en">${en}</span><b>${cap}</b></div><span class="mt-ar" aria-hidden="true">→</span><ul class="mt-soc">${soc.map(s=>`<li>${s}</li>`).join("")}</ul><div class="mt-ref">${refs.map(wiRef).join("")}</div></div>`).join("")}
+      </div>
+      <p class="mt-note">위 연결은 기업의 전문성과 사회적 수요를 바탕으로 <b>함께 기획할 수 있는 협력 방향의 예시</b>입니다. 특정 기업을 위해 확정된 사업이 아니며, 첫 상담에서 기업의 사업장 지역 · 보유 역량 · 관심 이슈를 바탕으로 함께 구체화합니다.</p>
+      <div class="memo-inline memo-only"><b>INTERNAL · 제조·모빌리티 기업 미팅 시</b>모빌리티·제조 행을 중심으로 설명합니다. ‘현대자동차그룹 이셰어’는 그룹 차원의 기존 협력 사례이며, 해당 기업 대상 신규 사업은 확정된 것이 없습니다. 사업장 소재 지역 · 임직원 참여 의향 · 관심 이슈를 먼저 묻고 6단계 중 Discover부터 함께 하자고 제안합니다.</div>
+      <p class="sec-more"><a class="btn brand" href="#test">우리 기업에 맞는 협력 방향 찾기 →</a></p>
+    </div>
+  </section>
+
+  <section class="sec wi-sec" id="wi-cases" aria-labelledby="wiCasesH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">Local impact cases</div><h2 id="wiCasesH">지역에서 시작해<br><em>함께 만든 협력 모델</em></h2><p>기업 · 지자체 · 공공기관 · 사회적기업이 함께 만든 지역 기반 사례입니다. 운영 중인 사업, 완료된 사업, 제안 단계의 모델을 구분해 표시합니다.</p></div>
+      ${localCards()}
+      <p class="sec-more"><a class="tlink" href="#partners">기업 파트너십 사례 ${CASES.length}건과 함께 보기 →</a></p>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="wiFinalH">
+    <div class="wrap">
+      <h2 id="wiFinalH">기업의 가능성을<br><em>사회의 변화</em>로.</h2>
+      <div class="fin-act">
+        <p style="flex-basis:100%;color:var(--mute);margin-bottom:6px">함께 연결하고, 새롭게 해결하고, 더 큰 임팩트를 만듭니다.</p>
+        <a class="btn brand" href="#contact">협업 제안하기 →</a>
+        <a class="tlink" href="#test">맞춤형 협력 방향 먼저 찾기</a>
+        <a class="tlink" href="#partners">파트너십 사례 보기</a>
+      </div>
+    </div>
+  </section>`;
+}
+function impactHome(){
+  return `
+  <section class="hi-sec" id="impact-home" aria-labelledby="impactH">
+    <div class="wrap">
+      <div class="sec-head">${secLabel("04","How We Create Impact")}<h2 id="impactH">연결하고, 새롭게 해결하고,<br>더 큰 임팩트를 만듭니다</h2><p>월드비전은 기업의 자원과 사회의 필요를 연결해, 새로운 사회문제 해결 모델을 만드는 임팩트 파트너입니다.</p></div>
+      <div class="hi-ways">${WI_WAYS.map(([id,n,en,kr,d])=>`<a href="#impact" data-jump="${id}"><span class="sidx">${n}</span><span class="wi-en">${en}</span><b>${kr}</b><span class="d">${d}</span><span class="go">자세히 보기 →</span></a>`).join("")}</div>
+      <ol class="hi-steps" aria-label="6단계 추진 프로세스">${WI_STEPS.map(([en,kr],i)=>`<li><span>${String(i+1).padStart(2,"0")}</span>${en}<small>${kr}</small></li>`).join("")}</ol>
+      <p class="hi-more"><a class="tlink" href="#impact">우리가 일하는 방식 자세히 보기 →</a><a class="tlink" href="#impact" data-jump="wi-cases">로컬 임팩트 사례 ${LOCAL.length}건 보기 →</a></p>
+    </div>
+  </section>`;
+}
+
 let current=null;
 function render(){
   const h=(location.hash||"#home").slice(1);
@@ -4310,6 +4869,7 @@ function render(){
   document.body.classList.remove("has-memo");
   if(h==="explore"){v.innerHTML=vExplore();renderExplore();tab="explore"}
   else if(h==="strengths"){v.innerHTML=vStrengths();tab="strengths";startCine();revealRoles();initMap()}
+  else if(h==="impact"){v.innerHTML=vImpact();tab="impact"}
   else if(h==="partners"){v.innerHTML=vPartners();tab="partners"}
   else if(h==="collab"){v.innerHTML=flowNav("collab")+vCollab();initBuilder();tab="contact"}
   else if(h==="contact"){v.innerHTML=flowNav("contact")+vContact();tab="contact"}
