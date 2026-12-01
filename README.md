@@ -13,10 +13,11 @@
 `index.html`은 `body.html`에 문서 머리말을 붙여 만든 파일입니다. 내용을 고칠 때는 `body.html`을 고친 뒤 `index.html`을 다시 만들거나, 두 파일을 똑같이 고쳐 주세요.
 
 ## 화면 구조 (사용자 여정: 관심 → 협력 범위 → 사례 → 전문성 → 분야 → 진행 방식 → 협업 제안)
-- 상단 메뉴: HOME · 월드비전 기업파트너십 `#strengths` · **우리가 일하는 방식** `#impact` · 협력 분야 `#explore` · 파트너십 사례 `#partners` · 자료실 `#library` · **협업 제안** CTA `#contact`
-- HOME: Hero → 01 기업과 함께할 수 있는 협력 → 02 파트너십 사례 → 03 왜 월드비전 → 04 How We Create Impact(요약) → 05 사업장 지도 → 06 협력 분야 → 07 진행 방식 → 다음 단계 → Footer
-- 우리가 일하는 방식 `#impact` (2026.11 추가): Double Impact `#wi-double` · Orange Puzzle `#wi-puzzle` · Local Impact(협력 구조도) `#wi-local` · Collective Impact `#wi-collective` · 6단계 추진 프로세스 `#wi-process` · 기업 역량 연결 `#wi-match` · 로컬 임팩트 사례 `#wi-cases`
-  - 로컬 사례 4건은 `LOCAL` 데이터(body.html 스크립트, `vImpact` 위)에 있고 파트너십 사례 페이지 하단 `#local-cases`에도 같은 카드로 나옵니다. 상태값 `run`(운영 중)·`done`(완료)·`prop`(제안 단계)을 반드시 맞춰 주세요. 전통시장 AI 상생 솔루션은 제안 단계 모델입니다.
+- 상단 메뉴: HOME · 월드비전 기업파트너십 `#strengths` · 협력 분야 `#explore` · **우리가 일하는 방식** `#impact` · 파트너십 사례 `#partners` · 자료실 `#library` · **협업 제안** CTA `#contact`
+- HOME: Hero → 01 기업과 함께할 수 있는 협력 → 02 파트너십 사례 → 03 왜 월드비전 → 04 사업장 지도 → 05 협력 분야 → 06 진행 방식 → 다음 단계 → Footer
+- 우리가 일하는 방식 `#impact` (2026.11 추가): Double Impact `#wi-double` · Orange Puzzle `#wi-puzzle` · Local Impact(협력 구조도) `#wi-local` · Collective Impact `#wi-collective` · 6단계 추진 프로세스 `#wi-process`
+  - 로컬 사례 4건은 `LOCAL` 데이터(body.html 스크립트, `vImpact` 위)에 있고, 파트너십 사례 카드 목록에 기존 사례와 함께 나옵니다(필터 ‘로컬 임팩트’). 상태값 `run`(운영 중)·`done`(완료)·`prop`(제안 단계)을 반드시 맞춰 주세요. 전통시장 AI 상생 솔루션은 제안 단계 모델입니다.
+  - 협력 분야 페이지 하단에 산업별 맞춤 제안 블록 `#industry-fit`(`industryFit()`)이 있습니다.
   - 사진: `img/local/` (LOCAL, BUT IMPACTFUL 페이지와 동일. 주문진시장 사진은 Wikimedia Commons CC BY-SA 4.0 참고 이미지)
 - 사업장 지도 `#where`: ‘전 세계 사업장 보기’(대륙 선택·국가 선택·국가 정보·관련 사업/사례) / ‘전국 월드비전 사업장 보기’(지역 선택·마커 묶음·사업장 정보). 전체 보기·목록으로 보기 지원, 외부 지도 API 없음
   - 사업장 추가·수정은 `data/wv-sites.js`만 고치면 됩니다. 좌표가 없으면 `latitude/longitude`를 `null`로 두면 지도에는 안 나오고 목록에만 나옵니다(국내 마커 위치는 `node` 빌드 스크립트로 `map-geo.js`에 다시 계산 필요)
