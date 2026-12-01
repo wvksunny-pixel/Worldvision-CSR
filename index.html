@@ -1959,7 +1959,7 @@ body{font-size:17px;color:var(--ink);background:#fff}
 .wi-sec{scroll-margin-top:140px}
 .wi-en{display:block;font-family:var(--lat);font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--orange-ink);text-transform:uppercase}
 .wi-hero h1 em{font-style:normal;color:var(--brand)}
-.wi-hero .wi-key{font-size:clamp(18px,1.6vw,22px);font-weight:700;color:var(--ink);line-height:1.55;letter-spacing:-.03em;max-width:34em;margin-bottom:18px;border-left:3px solid var(--brand);padding-left:18px}
+.wi-hero .wi-key,.mb-hero .wi-key{font-size:clamp(18px,1.6vw,22px);font-weight:700;color:var(--ink);line-height:1.55;letter-spacing:-.03em;max-width:34em;margin-bottom:18px;border-left:3px solid var(--brand);padding-left:18px}
 .wi-ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:clamp(40px,5vw,64px)}
 .wi-ways a{display:flex;flex-direction:column;gap:6px;padding:24px 24px 28px 0;border-right:1px solid var(--rule)}
 .wi-ways a+a{padding-left:24px}
@@ -2049,7 +2049,7 @@ body{font-size:17px;color:var(--ink);background:#fff}
 .biz-h+.biz{margin-top:18px}
 .biz li{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1.3fr) minmax(0,.9fr);gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--rule)}
 .biz .k{font-weight:700;font-size:16.5px}
-.biz .ar{color:var(--brand);font-weight:800;font-size:20px;text-align:center}
+.biz .bz-ar{color:var(--brand);font-weight:800;font-size:20px;text-align:center}
 .biz .v{font-size:16px;color:var(--char)}
 .biz .e{justify-self:end}
 
@@ -2167,7 +2167,7 @@ body{font-size:17px;color:var(--ink);background:#fff}
   .col-goal{margin-top:16px}
   .wi-ex{grid-template-columns:1fr}
   .biz li{grid-template-columns:1fr;gap:4px}
-  .biz .ar{display:none}
+  .biz .bz-ar{display:none}
   .biz .v:before{content:"→ ";color:var(--brand);font-weight:800}
   .biz .e{justify-self:start}
 }
@@ -2193,6 +2193,100 @@ body{font-size:17px;color:var(--ink);background:#fff}
   .mt-row .mt-ref{grid-column:auto}
   .ls-pt>div{grid-template-columns:1fr;gap:2px}
   .pz-stats{grid-template-columns:1fr 1fr}
+}
+/* ===================== 현대모비스 협력 제안 (#mobis) ===================== */
+.mobis-pill{display:flex;align-items:center}
+@media (min-width:901px) and (max-width:1120px){.tabs:has(.mobis-pill){gap:12px}.tabs:has(.mobis-pill) a{font-size:13px}.tabs:has(.mobis-pill)~.top-cta{margin-left:10px}.tabs:has(.mobis-pill)~.pswitch{margin-left:10px}}
+.tabs a.mobis-pill{color:var(--orange-ink)!important;font-weight:700}
+.tabs a.mobis-pill[aria-current]:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--brand)}
+.mb-hero h1 em{font-style:normal;color:var(--brand)}
+.mb-note{margin-top:18px;font-size:14px!important;color:var(--mute);display:inline-block;padding:8px 14px;background:var(--stone);border-radius:8px}
+.mb-sub{font-size:clamp(20px,2vw,26px);font-weight:700;letter-spacing:-.03em;margin-bottom:20px}
+.mb-now{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mb-now div{background:var(--stone);border-radius:14px;padding:22px 22px 24px}
+.mb-now b{display:block;font-size:17px;font-weight:700;margin:8px 0 2px;letter-spacing:-.02em}
+.mb-now small{display:block;font-size:12.5px;color:var(--mute);font-weight:600;margin-bottom:8px}
+.mb-now p{font-size:14px;color:var(--char);line-height:1.6}
+.mb-assets{margin-top:0}
+.mb-assets li{grid-template-columns:minmax(0,1fr) 48px minmax(0,1.6fr) 0}
+.mb-why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;border-top:1px solid var(--ink)}
+.mb-why li{display:flex;gap:16px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.mb-why h3{font-size:18px;font-weight:700;margin-bottom:4px}
+.mb-why p{font-size:14.5px;color:var(--char)}
+.mb-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.mb-card{display:flex;flex-direction:column;gap:14px;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:26px}
+.mb-card.key{grid-column:1/-1;border:1.5px solid var(--brand);background:linear-gradient(180deg,var(--peach-bg),#fff 220px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;align-content:start}
+.mb-card.key>.mb-ch,.mb-card.key>h3,.mb-card.key>.mb-base,.mb-card.key>blockquote,.mb-card.key>.mb-ref,.mb-card.key>.mb-roles{grid-column:1/-1}
+.mb-ch{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.mb-idea{margin-left:auto;font-size:11.5px;font-weight:800;color:#a34200;background:var(--peach-bg);box-shadow:inset 0 0 0 1px #f2a56c;border-radius:999px;padding:3px 10px}
+.mb-card h3{font-size:clamp(19px,1.8vw,23px);font-weight:700;line-height:1.4;letter-spacing:-.035em}
+.mb-base{font-size:13.5px;color:var(--char);background:var(--stone);border-radius:8px;padding:10px 12px}
+.mb-card.key .mb-base{background:#fff}
+.mb-base b{display:block;font-size:11.5px;color:var(--mute);font-weight:800;letter-spacing:.04em;margin-bottom:2px}
+.mb-ideas b,.mb-how b{display:block;font-size:12.5px;font-weight:800;color:var(--orange-ink);margin-bottom:8px}
+.mb-ideas ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:14.5px;line-height:1.55}
+.mb-how ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mb-how li{display:flex;gap:10px;align-items:baseline;font-size:14.5px;font-weight:600}
+.mb-how li span{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.mb-roles{margin:0;display:grid;gap:8px}
+.mb-card.key .mb-roles{grid-template-columns:1fr 1fr;gap:12px}
+.mb-roles div{border-top:1px solid var(--rule);padding-top:10px}
+.mb-roles dt{font-size:12.5px;font-weight:800;color:var(--navy)}
+.mb-roles dd{margin:2px 0 0;font-size:13.5px;color:var(--char);line-height:1.6}
+.mb-card blockquote{margin:auto 0 0;font-size:15px;font-weight:700;line-height:1.6;border-left:3px solid var(--brand);padding-left:14px;color:var(--ink)}
+.mb-card.key blockquote{margin-top:4px;font-size:17px}
+.mb-ref{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;font-size:13px}
+.mb-ref>span{font-size:12px;font-weight:800;color:var(--mute)}
+.mb-ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mb-ways a{display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:14px;padding:22px;border:1px solid transparent;transition:border-color .15s}
+.mb-ways a:hover{border-color:var(--brand)}
+.mb-ways b{font-size:18px;font-weight:700}
+.mb-ways a>span:last-child{font-size:14px;color:var(--mute);line-height:1.6}
+.mb-steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--ink)}
+.mb-steps li{padding:16px 12px 0 0}
+.mb-steps span{display:block;font-family:var(--serif);color:var(--brand);font-size:19px;font-weight:600}
+.mb-steps b{display:block;font-family:var(--lat);font-size:13px;font-weight:800;letter-spacing:.08em}
+.mb-steps small{display:block;font-size:13.5px;color:var(--mute)}
+.mb-proof{display:grid;gap:20px}
+.mb-proof article{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:28px;padding:22px;border:1px solid var(--rule);border-radius:16px;background:#fff}
+.mb-ph{display:block;width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:10px;background:var(--stone)}
+.mb-ph img{width:100%;height:100%;object-fit:cover}
+.mb-pb{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.mb-pb h4{font-size:21px;font-weight:700;letter-spacing:-.035em}
+.mb-pb dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;width:100%}
+.mb-pb dt{font-size:12px;font-weight:800;color:var(--mute)}
+.mb-pb dd{margin:2px 0 0;font-size:14px;line-height:1.6;color:var(--char)}
+.mb-ext{width:100%;background:var(--peach-bg);border-radius:10px;padding:12px 14px;font-size:14.5px;color:#5b2600}
+.mb-ext b{display:block;font-size:12px;font-weight:800;color:var(--orange-ink);margin-bottom:2px}
+.mb-cases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mb-cases button{text-align:left;display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff}
+.mb-cases img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.mb-cc{display:flex;flex-direction:column;gap:8px;padding:14px 16px 16px}
+.mb-cc b{font-size:15px;line-height:1.45}
+.mb-fin{flex-wrap:wrap}
+.mb-quote{flex-basis:100%;font-size:clamp(17px,1.6vw,21px);font-weight:700;line-height:1.6;color:var(--ink);margin-bottom:10px}
+.mb-nexts{flex-basis:100%;list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mb-nexts li{display:flex;gap:10px;align-items:baseline;font-size:14.5px;font-weight:600;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+.mb-nexts span{font-family:var(--serif);color:var(--brand);font-size:17px;font-weight:600}
+.mb-src{margin-top:40px}
+@media (max-width:1100px){
+  .mb-now,.mb-ways,.mb-cases{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mb-steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}
+}
+@media (max-width:900px){
+  .mb-card.key{grid-template-columns:1fr}
+  .mb-card.key .mb-roles{grid-template-columns:1fr}
+  .mb-proof article{grid-template-columns:1fr}
+  .mb-why{grid-template-columns:1fr}
+  .mb-assets li{grid-template-columns:1fr}
+  .mb-nexts{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .mb-now,.mb-ways,.mb-cards,.mb-cases{grid-template-columns:1fr}
+  .mb-pb dl{grid-template-columns:1fr}
+  .mb-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mb-idea{margin-left:0}
 }
 </style>
 </head>
@@ -4577,8 +4671,7 @@ const LOCAL=[
   stats:[["15곳","1기 농촌 창업기업"],["4년","2026~2029 기수별 운영"],["5개","함께한 기관"]],
   partners:[["농림축산식품부","정부","유망 기업 발굴"],["현대백화점그룹","기업","상품 개발 · 위생 관리 · 유통 · 판로"],["사회적협동조합 멘토리","사회적경제조직","인큐베이팅 · 정기 멘토링"],["한국식품산업클러스터진흥원","공공기관","시제품 제작실 · 판로 입점"],["월드비전","WV","공동 기획 · 전문 멘토단 구성 · 성과 관리 · 전체 PM"]],
   ifyou:"유통·식품 기업이라면, 판로와 상품 개발 노하우가 지역 창업기업의 첫 매출이 됩니다.",
-  src:"월드비전 기후&소셜임팩트팀 발표(2026.9) · 언론 보도(미디어펜·크리스천투데이, 2026.8)",
-  memo:"1기 운영 중인 사업입니다. 성과(매출·판로 입점 등)는 아직 확정 수치가 없으니 언급하지 않습니다."},
+  src:"월드비전 기후&소셜임팩트팀 발표(2026.9) · 언론 보도(미디어펜·크리스천투데이, 2026.8)"},
  {id:"l2",no:"02",t:"세상에서 가장 안전한 목욕탕",st:"done",stl:"시즌1 완료",meta:"경기 안성시 일죽면",
   img:"img/local/iljuk-after.jpg",cap:"리모델링 후 일죽 목욕탕 ⓒ월드비전",
   lead:"지역의 노후 목욕탕을 주민 건강과 돌봄의 거점으로 전환한 사례",
@@ -4593,23 +4686,23 @@ const LOCAL=[
   partners:[["안성시 · 일죽면","지자체","공간 · 행정 · 시설 승인"],["이노션","기업","디자인 · 브랜딩 · 기금"],["지역 의료복지사회적협동조합","사회적경제조직","건강 · 돌봄 · 주민 조직화"],["한국사회가치평가 · 한양대학교","전문 평가기관","외부 성과 검증"],["월드비전","WV","문제 정의 · 기관 연결 · 취약계층 연계 · 전체 PM"]],
   pnote:"총 10개 기관이 참여했으며, 주요 기관을 표시했습니다.",
   ifyou:"디자인·건설·공간 전문 기업이라면, 지역의 낡은 생활시설이 다시 쓰이는 공간이 됩니다.",
-  src:"월드비전 기후&소셜임팩트팀 발표(2026.9) · 외부 기관 성과 측정",
-  memo:"시즌1 완료 사례. 성과 수치 3개는 외부 기관 3개년 측정 결과로만 인용합니다."},
- {id:"l3",no:"03",t:"진도군 트윈세대 해방프로젝트",st:"done",stl:"2025 완료 · 2026 확대",meta:"전남 진도군 · 2025.4~7",
-  img:"img/local/haebang-group.webp",cap:"해방프로젝트 참여 학생들 ⓒ월드비전",
-  lead:"지역 청소년의 경험 격차와 이동의 제약을 해결한 사례",
-  msg:"지역과 환경에 따른 경험의 격차를 줄이고 아이들의 가능성을 확장합니다.",
+  src:"월드비전 기후&소셜임팩트팀 발표(2026.9) · 외부 기관 성과 측정"},
+ {id:"l3",no:"03",t:"진도 청소년 진로탐색 ‘밋유어뷰티’",st:"run",stl:"진행 중 · 2026",meta:"전남 진도군 · 2026 · 아모레퍼시픽 후원",
+  img:"img/local/myb-camp.jpg",cap:"아모레퍼시픽 본사에서 열린 MYB 진로캠프 ⓒ월드비전",
+  lead:"지역 청소년의 경험 격차를 줄이고 진로 탐색 기회를 제공하는 사업",
+  msg:"사는 곳이 진로의 한계가 되지 않도록, 지역과 환경에 따른 경험의 격차를 줄입니다.",
   ways:["Double Impact","Collective Impact"],
-  core:["지역 청소년의 경험 빈곤 문제 발견","이동성과 새로운 경험 기회 제공","진로 탐색 및 자기효능감 향상","기업 · 교육기관 · 지역기관 협력"],
-  problem:"진로 정보와 직업체험 기회가 적은 인구감소지역에서는 아이들이 만날 수 있는 사람과 직업이 한정됩니다. 이동의 제약이 곧 경험의 제약이 됩니다.",
-  solution:"진도 군내중학교 학생 29명이 ‘해방자전거’로 이동의 장벽을 넘고, 서울의 기업과 기관 현장에서 다양한 직업인을 만나는 프로그램에 참여했습니다.",
-  stats:[["29명","군내중학교 참여 학생"],["+15.3%","자기효능감 변화"],["+16.6%","진로 인식 변화"]],
-  statNote:"출처: 「해방프로젝트 임팩트리포트」(2025)",
-  next:"파일럿의 성과를 바탕으로, 2026년에는 아모레퍼시픽 후원으로 진도 석교중학교 학생 27명이 참여하는 진로탐색 프로그램 ‘밋유어뷰티(Meet Your Beauty)’로 확대되어 진행 중입니다.",
-  partners:[["오리진디자인","소셜파트너","프로그램 기획 · 운영"],["아모레퍼시픽","기업","기업 현장 체험 · 2026 확대 사업 후원"],["진도교육지원청","교육기관","지역 학교와의 협력"],["서울용산경찰서","공공기관","서울 활동 안전교육 · 이동 지원"],["월드비전","WV","사업 기획 · 협력 체계 구축 · 운영"]],
+  core:["지역 청소년의 경험 빈곤 문제 발견","탐색 · 만남 · 설계 · 경험 4단계 진로 프로그램","기업 현장 멘토링과 직업 체험","기업 · 교육기관 · 공공기관 협력"],
+  problem:"진도처럼 진로 정보와 직업체험 기회가 적은 지역에서는 아이들이 만날 수 있는 사람과 직업이 한정됩니다. 경험이 줄면 꿈의 폭도 좁아집니다.",
+  solution:"진도 석교중학교 학생 27명이 자기 이해를 바탕으로 진로를 찾는 단계별 프로그램에 참여했습니다. 1박 2일 진로캠프에서는 아모레퍼시픽 본사에서 관심 분야의 멘토를 만나고, 서울경찰청에서 직업 현장을 체험했습니다.",
+  pillars:[["탐색","진로탐색 검사 · 온라인 진로 플랫폼"],["만남","관심 분야 전문 멘토 매칭"],["설계","멘토링을 바탕으로 진로설계 시트 작성"],["경험","서울경찰청 직업체험"]],
+  stats:[["27명","진도 석교중학교 참여 학생"],["4단계","탐색 · 만남 · 설계 · 경험"],["1박 2일","아모레퍼시픽 본사 · 서울경찰청 진로캠프"]],
+  statNote:"진행 중인 사업으로, 캠프 이후에도 멘토링과 진로탐색 활동이 이어집니다. 성과는 사업 종료 후 측정합니다.",
+  pilot:"2025년 진도 군내중학교에서 진행한 파일럿 ‘해방프로젝트’에서 출발했습니다. 학생 29명이 자전거로 이동의 장벽을 넘고 다양한 직업인을 만난 뒤 자기효능감 +15.3%, 진로 인식 +16.6%의 변화가 나타났고(「해방프로젝트 임팩트리포트」, 2025), 이 경험을 바탕으로 2026년 정식 프로그램으로 확대됐습니다.",
+  gal:[["img/local/myb-camp.jpg","2026 MYB 진로캠프 · 아모레퍼시픽 본사"],["img/local/haebang-group.webp","2025 파일럿 · 해방프로젝트"]],
+  partners:[["아모레퍼시픽","기업","사업 후원 · 본사에서 진로캠프와 멘토링"],["오리진디자인","소셜파트너","진로탐색 · 멘토링 프로그램 기획 · 운영"],["진도교육지원청","교육기관","지역 학교와의 협력"],["서울경찰청","공공기관","경찰 직업 · 진로 체험"],["월드비전","WV","사업 전반 기획 · 협력 체계 구축 · 운영"]],
   ifyou:"작은 파일럿도 기업이 함께하면 정식 사업으로 자랍니다. 일터를 열고 임직원이 멘토가 되는 것에서 시작할 수 있습니다.",
-  src:"「해방프로젝트 임팩트리포트」(2025) · 월드비전 기업후원 소식(2026.11)",
-  memo:"2025 해방프로젝트는 완료, 2026 MYB는 진행 중(성과 미확정). 아동 사진은 기존 공개 페이지에 사용한 사진만 사용했습니다."},
+  src:"월드비전 기업후원 소식(2026.11) · 「해방프로젝트 임팩트리포트」(2025)"},
  {id:"l4",no:"04",t:"전통시장 AI 상생 솔루션",st:"prop",stl:"제안 단계 · 파트너 모집",meta:"신규 제안 모델",
   img:"img/local/market-jumunjin.jpg",cap:"참고 이미지 · 주문진전통시장. 사진 Mobius6, Wikimedia Commons, CC BY-SA 4.0",ref:1,
   lead:"지역 전통시장의 디지털 전환과 아동 돌봄을 연결하는 신규 제안 모델",
@@ -4622,8 +4715,7 @@ const LOCAL=[
   partners:[["기업 파트너 (모집 중)","기업","사업 재원 · 결제·금융 인프라 · 캠페인"],["유디임팩트","AI 솔루션 기업","상인 AI 진단 · 교육 · 코칭"],["행정안전부 · 지자체 · 상인회","정부 · 공공","상인 참여 · 공공서비스 연계"],["월드비전","WV","협력 구조 설계 · 커뮤니티 허브 · 아동 영양 지원 · 성과 관리"]],
   pnote:"제안 기준의 협력 구조이며, 참여 기업과 지역이 정해지면 함께 다시 설계합니다.",
   ifyou:"금융·결제·플랫폼·IT 기업이라면, 결제 인프라와 디지털 역량이 시장의 매출과 아이들의 식사로 이어집니다.",
-  src:"전통시장 AI 상생 솔루션 제안서 · LOCAL, BUT IMPACTFUL(2026.11)",
-  memo:"제안 단계 모델 — 운영 중인 사업으로 소개하지 않습니다. 기존 제안 대상 기업명과 예산은 공개하지 않습니다."}
+  src:"전통시장 AI 상생 솔루션 제안서 · LOCAL, BUT IMPACTFUL(2026.11)"}
 ];
 const localById=Object.fromEntries(LOCAL.map(l=>[l.id,l]));
 const lst=l=>`<span class="lst ${l.st}">${l.stl}</span>`;
@@ -4654,13 +4746,12 @@ function openLocal(id){
     </dl>
     <section><h3>핵심 내용</h3><ul class="ls-core">${l.core.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></section>
     <section><h3>문제와 해결</h3><div class="ls-ps"><div><small>Problem</small><p>${esc(l.problem)}</p></div><div><small>${l.st==="prop"?"Proposed solution":"Solution"}</small><p>${esc(l.solution)}</p></div></div></section>
-    ${l.pillars?`<section><h3>세 가지를 함께</h3><div class="cs-stats">${l.pillars.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div></section>`:""}
+    ${l.pillars?`<section><h3>${l.id==="l4"?"세 가지를 함께":"프로그램 구성"}</h3><div class="cs-stats">${l.pillars.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div></section>`:""}
     ${l.stats?`<section><h3>${l.st==="run"?"운영 규모":"주요 성과"}</h3><div class="cs-stats">${l.stats.map(([n,t])=>`<div><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("")}</div>${l.statNote?`<p class="cs-note">${esc(l.statNote)}</p>`:""}</section>`:""}
-    ${l.next?`<section><h3>이후 확대</h3><p>${esc(l.next)}</p></section>`:""}
-    ${l.gal?`<section><h3>공간의 변화</h3><div class="cs-gal">${l.gal.map(([f,c])=>`<figure><img src="${f}" alt="" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join("")}</div></section>`:""}
+    ${l.pilot?`<section><h3>출발점: 2025 파일럿</h3><p>${esc(l.pilot)}</p></section>`:""}
+    ${l.gal?`<section><h3>${l.id==="l2"?"공간의 변화":"현장"}</h3><div class="cs-gal">${l.gal.map(([f,c])=>`<figure><img src="${f}" alt="" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join("")}</div></section>`:""}
     <section><h3>협력 주체별 역할</h3><div class="ls-pt">${l.partners.map(([n,k,r])=>`<div class="${k==="WV"?"wv":""}"><b>${esc(n)}<small>${k==="WV"?"중추지원조직":esc(k)}</small></b><span>${esc(r)}</span></div>`).join("")}</div>${l.pnote?`<p class="cs-note">${esc(l.pnote)}</p>`:""}</section>
     <section><h3>기업이 함께한다면</h3><p>${esc(l.ifyou)}</p></section>
-    <div class="memo-inline memo-only"><b>INTERNAL · 발표 메모</b>${esc(l.memo)}</div>
     <p class="cs-next"><a class="btn brand" href="#contact" data-close>${l.st==="prop"?"이 모델 함께 논의하기":"비슷한 협력 제안하기"} →</a> <a class="tlink" href="#impact" data-close data-jump="wi-process">월드비전의 추진 프로세스 보기</a></p>
     <p class="src">출처: ${esc(l.src)}</p>
   </div>`;
@@ -4691,7 +4782,6 @@ function industryFit(){return `
         ${WI_MATCH.map(([cap,en,soc,refs])=>`<div class="mt-row"><div class="mt-cap"><span class="wi-en">${en}</span><b>${cap}</b></div><span class="mt-ar" aria-hidden="true">→</span><ul class="mt-soc">${soc.map(s=>`<li>${s}</li>`).join("")}</ul><div class="mt-ref">${refs.map(wiRef).join("")}</div></div>`).join("")}
       </div>
       <p class="mt-note">위 연결은 기업의 전문성과 사회적 수요를 바탕으로 <b>함께 기획할 수 있는 협력 방향의 예시</b>입니다. 특정 기업을 위해 확정된 사업이 아니며, 첫 상담에서 기업의 사업장 지역 · 보유 역량 · 관심 이슈를 바탕으로 함께 구체화합니다.</p>
-      <div class="memo-inline memo-only"><b>INTERNAL · 제조·모빌리티 기업 미팅 시</b>모빌리티·제조 행을 중심으로 설명합니다. ‘현대자동차그룹 이셰어’는 그룹 차원의 기존 협력 사례이며, 해당 기업 대상 신규 사업은 확정된 것이 없습니다. 사업장 소재 지역 · 임직원 참여 의향 · 관심 이슈를 먼저 묻고 6단계 중 Discover부터 함께 하자고 제안합니다.</div>
       <p class="sec-more"><a class="btn brand" href="#test">우리 기업에 맞는 협력 방향 찾기 →</a></p>
     </div>
   </section>`;}
@@ -4719,7 +4809,7 @@ function vImpact(){
       </div>
       <p class="dbl-eq"><span>사회적 가치</span><i>+</i><span>실질적인 삶의 변화</span><i>=</i><em>DOUBLE IMPACT</em></p>
       <div class="wi-ex">
-        <button data-local="l3"><small>완료 사례 · 진도군</small><b>해방프로젝트</b><span>인구감소지역의 이동 제약 해소 + 청소년의 자기효능감·진로 인식 향상</span></button>
+        <button data-local="l3"><small>진행 사례 · 진도군</small><b>밋유어뷰티 (2025 해방프로젝트에서 확대)</b><span>지역 청소년의 경험 격차 해소 + 진로 탐색과 자기효능감 향상</span></button>
         <button data-local="l4"><small>제안 모델</small><b>전통시장 AI 상생 솔루션</b><span>전통시장 소상공인의 디지털 전환 + 아이들의 건강한 식탁</span></button>
       </div>
     </div>
@@ -4755,7 +4845,7 @@ function vImpact(){
         <div class="hub-node b"><span class="wi-en">Local partner</span><h4>지역기관</h4><p>현장 문제 발굴 · 대상자 연계 · 지역사회 이해</p></div>
       </div>
       <div class="biz-h"><h3>기업의 업종과 강점을 지역의 문제에 연결합니다</h3><span class="src" style="margin:0">예시 · 관련 사례가 있는 항목은 사례로 연결됩니다</span></div>
-      <ul class="biz">${WI_BIZ.map(([k,v,l])=>`<li><span class="k">${k}</span><span class="ar" aria-hidden="true">→</span><span class="v">${v}</span><span class="e">${l?wiRef(["l",l]):""}</span></li>`).join("")}</ul>
+      <ul class="biz">${WI_BIZ.map(([k,v,l])=>`<li><span class="k">${k}</span><span class="bz-ar" aria-hidden="true">→</span><span class="v">${v}</span><span class="e">${l?wiRef(["l",l]):""}</span></li>`).join("")}</ul>
     </div>
   </section>
 
@@ -4774,7 +4864,7 @@ function vImpact(){
 
   <section class="sec wi-sec" id="wi-process" aria-labelledby="wiProcH">
     <div class="wrap">
-      <div class="sec-head"><div class="label">Our process</div><h2 id="wiProcH">문제 발견부터 확산까지,<br><em>6단계</em>로 함께합니다.</h2><p>4가지 방법론은 아래의 추진 과정 안에서 작동합니다. 기업은 어느 단계에서든 참여할 수 있고, 처음부터 함께 설계할수록 기업의 강점이 사업에 깊이 반영됩니다.</p></div>
+      <div class="sec-head"><div class="label">Impact Builder · Our process</div><h2 id="wiProcH">문제 발견부터 확산까지,<br><em>전 과정을 설계하고 조율</em>합니다.</h2><p>월드비전은 후원금을 집행하는 데서 멈추지 않는 Impact Builder입니다. 기업의 요구를 듣고, 적합한 파트너를 발굴하고, 공동 기획부터 실행과 성과 관리까지 6단계 전 과정을 조율합니다. 4가지 방법론은 이 과정 안에서 작동합니다. 기업은 어느 단계에서든 참여할 수 있고, 처음부터 함께 설계할수록 기업의 강점이 사업에 깊이 반영됩니다.</p></div>
       <ol class="wsteps">${WI_STEPS.map(([en,kr,d],i)=>`<li><div class="dot"><b>${i+1}</b></div><span class="wi-en">${en}</span><h3>${kr}</h3><p>${d}</p></li>`).join("")}</ol>
       <p class="wloop"><i aria-hidden="true">↻</i>확산된 모델은 다른 지역의 새로운 문제 발견(Discover)으로 다시 이어집니다.</p>
       <p class="wi-next">이 방식으로 지자체·지역사회와 함께 만든 사례는 파트너십 사례에서 볼 수 있습니다. <a class="tlink" href="#partners" data-goto-local>로컬 임팩트 사례 ${LOCAL.length}건 보기 →</a></p>
@@ -4794,6 +4884,176 @@ function vImpact(){
     </div>
   </section>`;
 }
+/* ===================== 현대모비스 협력 제안 (외부 공유용) · #mobis =====================
+   외부 공유 전용 화면입니다. 내부 검토·전략·미확정 예산·담당자 정보는 이 파일(공개 저장소)에 넣지 않습니다.
+   현대모비스 활동 정보 출처: 현대모비스 지속가능경영 > 사회공헌 (mobis.com/kr/sustain/social.do), 2026.12 확인.
+   현대모비스 CI·로고는 사용하지 않습니다(텍스트 표기). 제안 내용은 모두 공동 기획 아이디어이며 확정 사업이 아닙니다. */
+const MB_NOW=[
+ ["EASY MOVE","이동","장애아동 이동편의 지원","2014~","맞춤형 이동편의 보조기구 지원과 장애아동 가족여행"],
+ ["SAFE MOVE","안전","투명우산 나눔 · 종합안전 체험랜드","2010~","어린이 빗길 교통안전과 사업장 지역 초등학생 안전 체험교육"],
+ ["NEXT MOVE","미래세대","주니어 공학교실 · 청소년 공학리더","2005~","과학·공학 교육과 자율주행·로보틱스 분야 공학인재 양성"],
+ ["GREEN MOVE","친환경","진천 미호강 생물다양성 보전","2023~","나무 식재, 하천 정화, 멸종위기종 복원과 생태 모니터링"]
+];
+const MB_ASSETS=[
+ ["자동차 부품 · 제조기술","청소년 기술교육, 안전한 생활공간 개선"],
+ ["모빌리티 · 전동화 기술","이동약자의 이동권, 아이들의 경험 기회"],
+ ["안전 기술 · 전문성","통학로·복지시설 안전, 안전교육"],
+ ["엔지니어 · 임직원 전문인력","멘토링, 진로교육, 기술 자문"],
+ ["국내외 사업장 · 글로벌 네트워크","사업장 지역의 문제를 해결하는 로컬 모델"],
+ ["협력사 · 공급망 네트워크","지역 소셜벤처·창업기업의 제품 개발과 판로"],
+ ["기술교육 · 인재육성 역량","교육 기회가 적은 지역으로 커리큘럼 확산"]
+];
+const MB_WHY=[
+ ["전국 현장 네트워크","전국 14개 지역사업본부와 73개소 전국 단위 네트워크로 지역 기반 사업을 빠르게 시작합니다."],
+ ["아동 중심의 사회문제 해결","75년 구호개발 경험을 바탕으로 아동의 성장 단계별 필요에서 사업을 설계합니다."],
+ ["기업 파트너십 기획 · 운영","기업의 기술·인프라·임직원을 현장과 연결한 파트너십을 기획하고 운영해 왔습니다."],
+ ["지자체 · 공공기관 협력","농림축산식품부, 안성시 등 정부·지자체와 함께 지역 사업을 추진해 왔습니다."],
+ ["혁신 파트너 발굴","오렌지퍼즐을 통해 사회적기업·소셜벤처와 공동사업을 기획합니다 (2023-2025 파트너 38개)."],
+ ["국내외 사업 수행","국제월드비전 네트워크로 46개국 421개 사업장에서 글로벌 파트너십을 진행할 수 있습니다."],
+ ["임팩트 측정 · 성과 관리","자체 임팩트 평가 프로그램 EPICS와 외부 기관 검증으로 성과를 측정합니다."]
+];
+const MB_PROP=[
+ {no:"01",en:"Responsible Mobility",t:"모든 아이들에게 이동할 권리와 경험할 기회를",
+  base:"장애아동 이동편의 지원 (2014~)",
+  msg:"이동의 자유는 단순히 목적지에 도착하는 것을 넘어, 아이들이 더 많은 경험과 가능성을 만나는 기회입니다.",
+  ideas:["장애아동 맞춤형 이동편의 지원과 가족 지원의 연계","지역 아동의 이동 제약으로 인한 교육·문화 경험 격차 해소","교통 취약지역 아동의 안전한 이동환경 조성","이동약자를 위한 지역사회 접근성 개선","이동권과 아동의 성장·발달 기회를 연결하는 사업"],
+  wv:"현장 수요 발굴 · 대상 아동과 가정 연계 · 지역기관 협력 · 사업 운영 · 성과 관리",
+  mb:"기술과 전문성 · 사업 재원 · 임직원 참여 · 관련 전문기관 협력",
+  ref:[["l","l3"],["c","c5"]]},
+ {no:"02",en:"Future Mobility Talent",t:"미래 모빌리티를 이끌 아이들의 가능성을 키우다",
+  base:"주니어 공학교실 (2005~) · 청소년 공학리더 (2018~)",
+  msg:"미래 모빌리티 기술을 만드는 기업이 미래세대의 가능성도 함께 키웁니다.",
+  ideas:["교육 인프라가 부족한 지역 청소년 대상 찾아가는 미래 모빌리티·자동차 기술교육","AI · 로봇 · 전동화 · 친환경 기술 STEAM 교육","현대모비스 엔지니어 임직원 멘토링","사업장 · 연구시설 견학과 직무 체험","장기적인 진로 탐색과 성장 지원"],
+  wv:"교육 기회가 상대적으로 부족한 지역과 취약계층 아동 발굴 · 장기 성장 관점의 프로그램 설계 · 학교·지역기관 연계 · 성과 관리",
+  mb:"교육 콘텐츠와 기술 전문성 · 엔지니어 멘토 · 사업장·연구시설 개방 · 사업 재원",
+  ref:[["p","dream"],["l","l3"]]},
+ {no:"03",en:"Safe Society",t:"기술과 전문성으로 더 안전한 지역사회를",
+  base:"투명우산 나눔 (2010~) · 종합안전 체험랜드",
+  msg:"기업의 안전 기술과 전문성이 아이들이 생활하는 공간의 안전으로 이어집니다.",
+  ideas:["아동 생활공간 안전환경 개선","통학로와 지역 아동 이동환경 안전 개선","지역 복지시설 안전 진단 및 개선","취약계층 대상 안전교육과 체험 프로그램","임직원 전문성을 활용한 안전 멘토링 · 투명우산 나눔과 연계한 확장 모델"],
+  wv:"안전 취약 공간과 대상 발굴 · 시설·지자체 협력 · 공간 개선 사업 운영 · 성과 측정",
+  mb:"안전 기술과 진단 전문성 · 임직원 참여 · 사업 재원 · 안전교육 노하우",
+  ref:[["p","infra"],["l","l2"]]},
+ {no:"04",en:"Local Impact",t:"현대모비스 사업장이 있는 지역에서 새로운 사회적 가치를",key:1,
+  base:"사업장 인근 결연기관 후원 · 임직원 자원봉사",
+  msg:"현대모비스가 위치한 지역에서 시작해 지역사회에 지속가능한 변화를 남깁니다.",
+  how:["사업장 인근 지역의 사회문제와 수요 발굴","지자체 · 지역 공공기관 협력","오렌지퍼즐로 사회적기업 · 소셜벤처 매칭","기업 기술과 임직원 역량을 활용한 공동사업","지역 문제 해결 모델 개발과 확산"],
+  ideas:["제조기술을 활용한 지역 청소년 기술교육","지역 소셜벤처 제품 개발과 판로 지원","사업장 인근 아동친화 공간 조성","AI · 디지털 기술을 활용한 지역사회 문제 해결","전통시장 · 소상공인 디지털 전환과 아동 돌봄 연계","지역의 취약계층과 사회적기업을 연결하는 상생 모델"],
+  wv:"지역 수요 조사 · 지자체·공공기관 협력 · 오렌지퍼즐 파트너 매칭 · 사업 기획과 운영 · 성과 측정과 확산",
+  mb:"사업장 지역 거점 · 기술과 임직원 역량 · 협력사 네트워크 · 사업 재원",
+  ref:[["l","l1"],["l","l2"],["l","l4"]]}
+];
+const MB_EXT={
+ l1:"협력사·공급망 네트워크와 임직원 전문성을 지역 창업기업의 제품 개발·품질 관리 멘토링과 판로로 연결할 수 있습니다.",
+ l2:"안전 기술과 임직원 전문성을 사업장 인근의 노후 생활시설·복지시설 안전환경 개선으로 확장할 수 있습니다.",
+ l3:"주니어 공학교실과 청소년 공학리더의 경험을, 교육 기회가 적은 지역 청소년의 모빌리티 진로 탐색과 이동 경험으로 넓힐 수 있습니다.",
+ l4:"AI·소프트웨어 역량과 엔지니어 임직원을 사업장 인근 전통시장의 디지털 전환과 아동 돌봄 연계에 접목할 수 있습니다."
+};
+function vMobis(){
+  const prop=x=>`<article class="mb-card${x.key?" key":""}">
+      <div class="mb-ch"><span class="sidx">${x.no}</span><span class="wi-en">${x.en}</span><span class="mb-idea">공동 기획 아이디어</span></div>
+      <h3>${x.t}</h3>
+      <p class="mb-base"><b>현대모비스가 이어 온 활동</b>${x.base}</p>
+      ${x.how?`<div class="mb-how"><b>협력 방식</b><ol>${x.how.map((h,i)=>`<li><span>${i+1}</span>${h}</li>`).join("")}</ol></div>`:""}
+      <div class="mb-ideas"><b>${x.key?"예시 사업":"확장 아이디어"}</b><ul>${x.ideas.map(i=>`<li>${i}</li>`).join("")}</ul></div>
+      <dl class="mb-roles"><div><dt>월드비전</dt><dd>${x.wv}</dd></div><div><dt>현대모비스</dt><dd>${x.mb}</dd></div></dl>
+      <blockquote>${x.msg}</blockquote>
+      <p class="mb-ref"><span>참고</span>${x.ref.map(wiRef).join("")}</p>
+    </article>`;
+  return `
+  <section class="phead2 mb-hero"><div class="wrap">
+    <div class="h-label">HYUNDAI MOBIS × WORLD VISION · PARTNERSHIP PROPOSAL</div>
+    <h1>기술로 이동의 미래를 만들고, <br>협력으로 <em>아이들의 미래</em>를 넓힙니다.</h1>
+    <p class="wi-key">현대모비스가 가진 기술과 전문성, 글로벌 네트워크를 사회문제 해결에 연결하고, 월드비전의 현장 전문성과 혁신 파트너 네트워크를 통해 지속가능한 사회적 가치를 함께 만들어갑니다.</p>
+    <p>현대모비스의 CSR 중점 영역인 Responsible Mobility · Safe Society · Sustainable Planet 위에서, 이미 이어 온 활동의 가치를 넓히고 새로운 사회적 수요와 연결하는 협력 방향을 제안합니다.</p>
+    <p class="mb-note">이 화면의 협력 방향은 공동 기획을 위한 제안이며, 확정된 사업이 아닙니다.</p>
+  </div></section>
+  <nav class="anav" aria-label="현대모비스 협력 제안 바로가기"><div class="wrap">
+    <a href="#mobis" data-scroll="mb-vision">Partnership Vision</a><a href="#mobis" data-scroll="mb-why">Why World Vision</a><a href="#mobis" data-scroll="mb-opp">협력 기회</a><a href="#mobis" data-scroll="mb-how">How We Work</a><a href="#mobis" data-scroll="mb-proof">Proven Impact</a><a href="#mobis" data-scroll="mb-next">함께 만들기</a>
+  </div></nav>
+
+  <section class="sec wi-sec" id="mb-vision" aria-labelledby="mbVisionH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">01 · Partnership Vision</div><h2 id="mbVisionH">현대모비스의 역량이<br><em>아이들의 삶과 지역의 변화</em>로</h2><p>단순 기부와 물품 지원을 넘어, 현대모비스의 핵심 역량이 사업의 핵심 솔루션이 되도록 함께 설계합니다.</p></div>
+      <h3 class="mb-sub">현대모비스가 이미 만들어 온 가치</h3>
+      <div class="mb-now">${MB_NOW.map(([en,cat,t,y,d])=>`<div><span class="wi-en">${en}</span><b>${t}</b><small>${cat} · ${y}</small><p>${d}</p></div>`).join("")}</div>
+      <p class="src">출처: 현대모비스 지속가능경영 &gt; 사회공헌 (mobis.com) · 월드비전은 이 활동과 중복되지 않도록, 그 가치를 넓히는 방향으로 협력을 제안합니다.</p>
+      <h3 class="mb-sub" style="margin-top:56px">현대모비스의 자산이 사회적 가치가 되는 방식</h3>
+      <ul class="biz mb-assets">${MB_ASSETS.map(([k,v])=>`<li><span class="k">${k}</span><span class="bz-ar" aria-hidden="true">→</span><span class="v">${v}</span><span class="e"></span></li>`).join("")}</ul>
+    </div>
+  </section>
+
+  <section class="sec ivory wi-sec" id="mb-why" aria-labelledby="mbWhyH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">02 · Why World Vision</div><h2 id="mbWhyH">기업과 사회의 문제를 잇는<br><em>임팩트 파트너</em></h2><p>월드비전은 후원금을 집행하는 기관이 아니라, 현장의 문제를 발견하고 파트너를 연결해 사업 전체를 설계하고 운영하는 파트너입니다.</p></div>
+      <ol class="mb-why">${MB_WHY.map(([t,d],i)=>`<li><span class="sidx">${String(i+1).padStart(2,"0")}</span><div><h3>${t}</h3><p>${d}</p></div></li>`).join("")}</ol>
+      <p class="sec-more"><a class="tlink" href="#strengths">월드비전 기업파트너십 자세히 보기 →</a></p>
+    </div>
+  </section>
+
+  <section class="sec wi-sec" id="mb-opp" aria-labelledby="mbOppH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">03 · Partnership Opportunities</div><h2 id="mbOppH">현대모비스와 함께<br><em>새롭게 만들 수 있는 협력</em></h2><p>현대모비스가 이어 온 활동을 출발점으로, 그 사회적 가치를 넓히거나 새로운 사회적 수요와 연결하는 네 가지 방향입니다. 구체적인 내용은 첫 협의에서 함께 정합니다.</p></div>
+      <div class="mb-cards">${MB_PROP.map(prop).join("")}</div>
+    </div>
+  </section>
+
+  <section class="sec ivory wi-sec" id="mb-how" aria-labelledby="mbHowH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">04 · How We Work</div><h2 id="mbHowH">월드비전은<br><em>Impact Builder</em>입니다</h2><p>기업의 요구를 듣고, 적합한 파트너를 발굴하며, 공동 기획부터 사업 실행과 성과 관리까지 전체 과정을 조율합니다.</p></div>
+      <div class="mb-ways">${WI_WAYS.map(([id,n,en,kr,d])=>`<a href="#impact" data-jump="${id}"><span class="sidx">${n}</span><span class="wi-en">${en}</span><b>${kr}</b><span>${d}</span></a>`).join("")}</div>
+      <ol class="mb-steps" aria-label="6단계 추진 프로세스">${WI_STEPS.map(([en,kr],i)=>`<li><span>${String(i+1).padStart(2,"0")}</span><b>${en}</b><small>${kr}</small></li>`).join("")}</ol>
+      <p class="sec-more"><a class="tlink" href="#impact">우리가 일하는 방식 자세히 보기 →</a></p>
+    </div>
+  </section>
+
+  <section class="sec wi-sec" id="mb-proof" aria-labelledby="mbProofH">
+    <div class="wrap">
+      <div class="sec-head"><div class="label">05 · Proven Impact</div><h2 id="mbProofH">이미 현장에서<br><em>증명한 협력</em></h2><p>기업 파트너십과 지역사회 협력 사례입니다. 운영 중·완료된 사업과 제안 단계의 모델을 구분해 표시했습니다.</p></div>
+      <h3 class="mb-sub">로컬 임팩트 사례와 현대모비스 확장 방향</h3>
+      <div class="mb-proof">${LOCAL.map(l=>`<article>
+        <button class="mb-ph" data-local="${l.id}" aria-label="${esc(l.t)} 자세히 보기"><img src="${l.img}" alt="" loading="lazy"></button>
+        <div class="mb-pb">
+          <div class="pc-cat">${lst(l)}<span>${esc(l.meta)}</span></div>
+          <h4>${l.t}</h4>
+          <dl>
+            <div><dt>발견한 문제</dt><dd>${esc(l.problem)}</dd></div>
+            <div><dt>${l.st==="prop"?"제안 솔루션":"설계한 솔루션"}</dt><dd>${esc(l.lead)}</dd></div>
+            <div><dt>참여 파트너</dt><dd>${l.partners.map(p=>esc(p[0])).join(" · ")}</dd></div>
+            <div><dt>${l.st==="prop"?"단계":"변화와 성과"}</dt><dd>${l.st==="prop"?"제안 단계 모델 · 운영 성과 없음":l.stats.map(s=>`${esc(s[0])} ${esc(s[1])}`).join(" · ")}</dd></div>
+          </dl>
+          <p class="mb-ext"><b>현대모비스와 확장한다면</b>${MB_EXT[l.id]}</p>
+          <button class="tlink" data-local="${l.id}">파트너별 역할까지 자세히 보기 →</button>
+        </div>
+      </article>`).join("")}</div>
+      <h3 class="mb-sub" style="margin-top:64px">기업 파트너십 사례</h3>
+      <div class="mb-cases">${["c5","c1","c3","c7"].map(id=>{const c=CASES.find(x=>x.id===id),x=CASE_X[id]||{};return `<button data-case="${c.id}">${x.photo?`<img src="${x.photo}" alt="" loading="lazy">`:""}<span class="mb-cc">${coLogo(c.co,"sm")}<b>${esc(c.t)}</b></span></button>`}).join("")}</div>
+      <p class="sec-more"><a class="tlink" href="#partners">파트너십 사례 모두 보기 →</a></p>
+    </div>
+  </section>
+
+  <section class="final mb-final wi-sec" id="mb-next" aria-labelledby="mbNextH">
+    <div class="wrap">
+      <h2 id="mbNextH">Let's Build<br><em>Impact Together</em></h2>
+      <div class="fin-act mb-fin">
+        <p class="mb-quote">현대모비스의 기술과 월드비전의 현장 전문성이 만나면, 더 많은 아이들의 가능성과 지역사회의 미래가 달라집니다.</p>
+        <ol class="mb-nexts"><li><span>01</span>관심 있는 협력 방향 선택</li><li><span>02</span>사업장 지역과 사회적 수요 함께 검토 (Discover)</li><li><span>03</span>공동 기획 워크숍 (Design)</li><li><span>04</span>파트너 연결과 실행안 확정 (Connect)</li></ol>
+        <a class="btn brand" href="#contact">협업 논의 시작하기 →</a>
+        <a class="tlink" href="#explore">월드비전 협력 분야 보기</a>
+        <a class="tlink" href="#strengths">월드비전 기업파트너십</a>
+      </div>
+      <p class="src mb-src">현대모비스 사회공헌 활동 정보: 현대모비스 지속가능경영 &gt; 사회공헌 (mobis.com, 2026.12 확인). 월드비전 수치: 2026 통합제안서 · 월드비전 기업파트너십 자료. 제안된 협력 방향은 공동 기획을 위한 아이디어로, 확정된 사업이 아닙니다.</p>
+    </div>
+  </section>`;
+}
+function syncMobisPill(){
+  let on=false; try{on=sessionStorage.getItem("wv-mobis")==="1"}catch(e){}
+  if(location.hash==="#mobis"){on=true;try{sessionStorage.setItem("wv-mobis","1")}catch(e){}}
+  let a=document.getElementById("mobisPill");
+  if(on&&!a){a=document.createElement("a");a.id="mobisPill";a.className="mobis-pill";a.href="#mobis";a.textContent="현대모비스 협력 제안";const t=document.getElementById("tabs");t&&t.appendChild(a)}
+  if(a)a.toggleAttribute("aria-current",location.hash==="#mobis");
+}
+
 let current=null;
 function render(){
   const h=(location.hash||"#home").slice(1);
@@ -4802,6 +5062,7 @@ function render(){
   if(h==="explore"){v.innerHTML=vExplore();renderExplore();tab="explore"}
   else if(h==="strengths"){v.innerHTML=vStrengths();tab="strengths";startCine();revealRoles();initMap()}
   else if(h==="impact"){v.innerHTML=vImpact();tab="impact"}
+  else if(h==="mobis"){v.innerHTML=vMobis();tab="mobis"}
   else if(h==="partners"){v.innerHTML=vPartners();tab="partners"}
   else if(h==="collab"){v.innerHTML=flowNav("collab")+vCollab();initBuilder();tab="contact"}
   else if(h==="contact"){v.innerHTML=flowNav("contact")+vContact();tab="contact"}
@@ -4814,9 +5075,10 @@ function render(){
   else{v.innerHTML=vHome();startHero();sweepHL();initMap()}
   $$("header [data-tab]").forEach(a=>a.toggleAttribute("aria-current",a.dataset.tab===tab));
   $$("header [data-tab]").forEach(a=>{if(a.dataset.tab===tab)a.setAttribute("aria-current","page")});
+  syncMobisPill();
   $("#tabs").classList.remove("open");$("#menuBtn").setAttribute("aria-expanded","false");
   $("#memo").setAttribute("aria-hidden",String(!(S.presenter&&current)));
-  document.title=(current?current.t+" · ":"")+"월드비전 기업파트너십";
+  document.title=tab==="mobis"?"현대모비스 × 월드비전 협력 제안":(current?current.t+" · ":"")+"월드비전 기업파트너십";
   countUp(); syncAdd(); if(!render.keep)window.scrollTo(0,0); render.keep=false;
   if(S.jump){const id=S.jump;S.jump=null;setTimeout(()=>{const el=document.getElementById(id);el&&el.scrollIntoView({block:"start"})},60)}
 }
