@@ -2205,7 +2205,7 @@ body{font-size:17px;color:var(--ink);background:#fff}
       <a href="#partners" data-tab="partners">파트너십 사례</a>
       <a href="#library" data-tab="library">자료실</a>
     </nav>
-    <button class="pswitch" id="pswitch" aria-pressed="false" title="발표자 모드 (단축키 P)"><i></i><span class="t">발표자</span></button>
+    
     <a class="btn brand top-cta" href="#contact" data-tab="contact">협업 제안 <span class="badge lat" id="pcount" data-n="0">0</span></a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="tabs">메뉴</button>
   </div>
@@ -2258,10 +2258,11 @@ const CASES=[
  {id:"c3",co:"SK하이닉스",t:"행복도시락 사업 '행복쿡 프로그램' 성료",d:"경기 5개 지역 취약계층 어르신·아동 대상 AI 맞춤영양 도시락 지원, 총사업비 12.6억원(1차년도 누적 1만6473건 배송).",p:["meal"]},
  {id:"c4",co:"SK에코플랜트",t:"AI 해양정화 로봇 도입 업무협약",d:"울산 SK AI데이터센터 인근 해양쓰레기 AI로봇 정화+해양환경교육.",p:["climate"]},
  {id:"c5",co:"현대자동차그룹",t:"친환경 EV 패키지지원사업(이셰어) 협약",d:"2028년까지 사회복지기관 120곳에 전기차 120대·충전기 240기 지원.",p:["climate","infra"]},
- {id:"c6",co:"영원무역그룹",t:"누적 1억 달러 기부 기념 현판 제막식",d:"1993년부터 30년 협력, '글로벌 필란트로피월' 제1호 헌정기업(20여개국 100만명 이상 지원).",p:["social"]},
+ {id:"c6",co:"영원무역그룹",g:1,t:"누적 1억 달러 기부 기념 현판 제막식",d:"1993년부터 30년 협력, '글로벌 필란트로피월' 제1호 헌정기업(20여개국 100만명 이상 지원).",p:["social"]},
  {id:"c7",co:"기아",t:"알바니아·짐바브웨 '그린라이트 프로젝트' 현지 이양",d:"알바니아 장애아동 치료센터·모바일홈케어(4300명 수혜), 짐바브웨 농업·광업 인프라(3만4000명 수혜), 15년간 15개국 19개 거점 운영.",p:["income"]},
- {id:"c8",co:"JYP엔터테인먼트",t:"함께 9국 아동에 68억 지원",d:"최근5년 68.5억원(환아치료비+국내외 재난 긴급구호: 코로나19, 강원산불, 튀르키예대지진, 미얀마·베네수엘라 지진 등), 환아 3934명 지원.",p:["relief-kr","relief-intl"]},
+ {id:"c8",co:"JYP엔터테인먼트",g:1,t:"함께 9국 아동에 68억 지원",d:"최근5년 68.5억원(환아치료비+국내외 재난 긴급구호: 코로나19, 강원산불, 튀르키예대지진, 미얀마·베네수엘라 지진 등), 환아 3934명 지원.",p:["relief-kr","relief-intl"]},
  {id:"c10",co:"KB증권",t:"인도네시아 '무지개교실' 완공·'무지개숲' 맹그로브 협약",d:"북자카르타 칠린싱 알 라흐마 사립학교 교실·컴퓨터실 개보수와 태양광 패널 설치, 카푹 무아라 지역 맹그로브 20만 그루 식재 협약(2025.9).",p:["edu","climate"]},
+ {id:"c11",co:"월드비전 국제사업",wv:1,t:"인도네시아 수라바야 맹그로브 복원 및 산림어업 사업",d:"맹그로브 조림과 산림어업으로 수라바야 70ha 맹그로브 숲 복원과 주민 소득 증대를 함께 추진(2023.11~2026.12, 직접 수혜자 약 1,200명).",p:["climate","income"]},
  {id:"c9",co:"우리금융저축은행",t:"'With우리 소셜트립' 기탁식",d:"청주 취약계층 아동·청소년 대상 문화체험·환경캠프 사업비 1.1억원 기탁.",p:["dream"]}
 ];
 
@@ -2669,7 +2670,7 @@ const STR={
  awards:[["2026 대한민국 NGO 브랜드신뢰도 1위, 월드비전","한국능률협회컨설팅 선정"],["제3회 삼일투명경영 대상 수상","삼일회계법인 삼일미래재단"],["비영리 투명성 우수사례","한국회계학회 보고서"],["월드비전은 믿을 수 있는 기관","2024 후원자 만족도조사, 5,569명 응답자"]],
  effects:[["기업의 사회적 영향력 극대화","글로벌 파트너십 46개국 421개 사업장에서 <mark>약 40만명 아동</mark>들을 대상으로 기업 맞춤형 사업모델을 개발하고 진행합니다."],["브랜드 이미지 강화","75년 이상의 역사를 이어온 월드비전은 신뢰성 있고 차별화된 기업의 이미지를 함께 만들어 갑니다."],["임직원 참여 강화","임직원들이 기업 사회 공헌의 가치를 느끼고, 자부심 속에서 즐겁게 일할 수 있도록 함께 프로그램을 만들어 갑니다."],["고객 가치 창출","기업의 고객이 나눔의 가치를 실현할 수 있는 문화를 선도해 갑니다."],["사업의 효과성","월드비전 자체 임팩트 평가프로그램인 EPICS*를 통해 사업성과를 측정합니다. *Empathy · Preference · Impact · Communication · Suggestion"],["ESG 경영 성과 강화","정량화된 사회적 가치 측정 결과를 ESG 보고서·평가 대응 자료로 활용해 지속가능경영 성과를 뒷받침합니다."]]
 };
-const caseArea=c=>[...new Set(c.p.map(id=>byId[id].area))];
+const caseArea=c=>[...new Set([...c.p.map(id=>byId[id].area),...(c.g?["intl"]:[])])];
 
 /* HOME 히어로 자동 전환: 화면을 꽉 채우는 현장 사진만 사용 (흰 배경 스튜디오·제품 사진은 박스처럼 보여 제외) */
 const HERO_SLIDES={dom:[["crisis","crisis"],["meal","meal-vol"],["special","special"],["infra","infra"]],intl:[["health","health"],["water","water"],["edu","edu"],["protect","protect"],["income","income"],["food","foodaid"]]};
@@ -2900,10 +2901,10 @@ function vStrengths(){
 }
 
 /* 파트너십 사례 — 사례 데이터: CASES(협력 사례 원문) + CASE_X(사례 사진·분류·참여 방식, SK 4건 상세: 기간·지역·예산·파트너·성과·추진 경과). 출처: wvcsr.github.io */
-const CASE_X={"c1": {"cat": "기후변화대응사업(국내)", "fund": "기금후원", "photo": "img/cases/ph280.jpg", "detail": {"title": "SK하이닉스 × 월드비전 — 청주 도심 도시숲 조성사업", "period": "2024.7 ~ 2026.12 (준공식 2026.10 예정)", "location": "충북 청주시 흥덕구 SK로 3km 구간(그린로드) + SK하이닉스 청주캠퍼스 0.3km(에메랄드로드)", "budget": "총사업비 58억 5,650만원", "partners": "SK하이닉스(사업비지원) · 월드비전(사업총괄·관리) · 충북공동모금회(배분·모니터링) · 생명의숲(조성기획·성과측정) · 청주시(민관협력·사후관리)", "summary": "2024년 7월, SK하이닉스와 월드비전은 충북공동모금회·생명의숲·청주시와 손잡고 청주 도심 한복판에 도시숲을 조성하는 프로젝트에 착수했습니다. 청주시 시목인 느티나무를 중심으로 교목·관목을 심어 미세먼지와 열섬현상에 시달리는 도심에 숨통을 틔우고, 2025년 11월 착공식을 시작으로 2026년 준공을 향해 가고 있습니다.", "stats": [{"n": "58.6억원", "l": "총사업비"}, {"n": "3,300㎡", "l": "조성면적(SK로 양방)"}, {"n": "3.6톤/년", "l": "미세먼지 흡수 예상효과"}, {"n": "800톤/년", "l": "온실가스 저감 예상효과"}], "note": "환경 성과 수치는 준공 후 실측 전까지의 계획 기준 예상효과입니다.", "timeline": [{"date": "2024.7", "label": "협약 체결", "desc": "SK하이닉스·월드비전·충북공동모금회·생명의숲·청주시 5자 MOU 체결"}, {"date": "2024.7~2025.11", "label": "조성 착수", "desc": "느티나무 중심 교목·관목 약 85,000주 식재 계획 수립 및 1~2차년도 조성"}, {"date": "2025.11.10", "label": "착공식 개최", "desc": "청주시 SK로 일대에서 착공식 진행, 청주시장·SK하이닉스 부사장 등 참석"}, {"date": "2026.10 (예정)", "label": "준공", "desc": "3차년도 준공 및 SKT LoRa망 기반 생육·탄소저감 원격관제 개시"}], "photos": [["img/cases/ph277.jpg", "7차 추진협의회 — 사업 진행상황 점검회의"], ["img/cases/ph278.jpg", "식재 현장 — 굴착기를 활용한 교목 식재 작업"], ["img/cases/ph279.jpg", "SK하이닉스 청주캠퍼스 인근 조성 현장 점검"], ["img/cases/ph280.jpg", "2025.11.10 착공식 시삽 세리머니 — SK하이닉스·월드비전·청주시 관계자 참석"]]}}, "c2": {"cat": "국내-꿈지원사업", "fund": "기금후원", "photo": "img/cases/ph285.jpg", "detail": {"title": "SK이노베이션 × 월드비전 — SK 1% 행복나눔 꿈지원·난치병치료비 지원사업", "period": "2018.6 ~ 현재 (9년째, 분기별 후원)", "location": "울산·경남 지역", "budget": "누적 후원금 약 39.7억원(2018~2026, 순수사업비 기준 약 37.6억원)", "partners": "SK이노베이션(재원, 사회복지공동모금회 경유 배분) · 월드비전 경남울산사업본부(사업운영·사례관리·운영자문위원회) · 사회복지공동모금회(CCK)", "summary": "2018년 6월 시작된 SK이노베이션의 'SK 1% 행복나눔' 후원은 사회복지공동모금회를 통해 월드비전 경남울산사업본부로 배분되어, 울산·경남 지역 난치병·소아암 아동의 치료비와 저소득 청소년의 꿈지원사업을 9년째 이어오고 있습니다. 2018~2026년 누적으로 난치병·소아암 아동 365명(334가구, 27.5억원), 꿈지원 아동·청소년 206명(190가구, 10.2억원)을 지원했으며, 매 분기 정기 후원과 운영자문위원회(교육·의료 전문가 7인) 심의를 거쳐 지속적으로 대상자를 선정·관리합니다.", "stats": [{"n": "39.7억원", "l": "누적 후원금(2018~2026)"}, {"n": "365명", "l": "누적 난치병·소아암 치료비 지원(334가구)"}, {"n": "206명", "l": "누적 꿈지원사업 지원(190가구)"}, {"n": "9년째", "l": "연속 후원(2018~현재)"}], "note": null, "timeline": [{"date": "2018.6", "label": "후원 시작", "desc": "SK이노베이션 'SK 1% 행복나눔', 사회복지공동모금회 경유 아동 난치병지원·꿈지원사업 첫 배분"}, {"date": "2018~2026", "label": "누적 실적(9년차)", "desc": "난치병·소아암 아동 365명(334가구, 순수사업비 27.5억원), 꿈지원 아동·청소년 206명(190가구, 순수사업비 10.2억원) 누적 지원"}, {"date": "2026.5", "label": "꿈나무 지원금 전달식", "desc": "'SK이노베이션 1% 행복나눔 꿈나무 지원금 전달식' 개최, 총 지원금 1억 2천만원 전달"}, {"date": "2026", "label": "지속 지원", "desc": "난치병 아동 50명(지속 39명+신규 11명), 꿈지원 15명 지속 지원, 운영자문위원회(위원장: 월드비전 경남울산사업본부장 등 7인) 운영"}], "photos": [["img/cases/ph285.jpg", "2026.5 SK이노베이션 1% 행복나눔 꿈나무 지원금 전달식 — 총 지원금 1억 2천만원"], ["img/cases/ph286.jpg", "국방부장관기 태권도대회 여자중등부 2위 — 꿈지원 대상 청소년 입상"], ["img/cases/ph287.jpg", "울산광역시교육감배 테니스대회 남고부 복식 1위 — 꿈지원 대상 청소년 입상"], ["img/cases/ph288.jpg", "2025 로봇올림피아드 창원전국지능로봇경진대회 다수 입상 — 꿈지원 대상 청소년 활동"]]}}, "c3": {"cat": "국내-식생활취약아동지원사업", "fund": "임직원참여형", "photo": "img/cases/ph234.jpg", "detail": {"title": "SK하이닉스 × 월드비전 — 행복도시락 AI 영양사", "period": "2025.8 ~ 2027.2 (1~3차)", "location": "경기 광주·안성·여주·용인(어르신) / 경기 이천(아동)", "budget": "총사업비 12억 6,368만원(1~3차)", "partners": "SK하이닉스(후원) · 월드비전(총괄) · 행복투게더 이천점(제조·배송) · ㈜나눔비타민(AI·플랫폼)", "summary": "2025년 8월 시작된 '행복도시락' 사업은 SK하이닉스의 후원으로 경기도 5개 지역의 취약계층 어르신과 아동에게 AI 기반 맞춤 영양 지원을 제공합니다. 어르신께는 매주 밑반찬 도시락과 AI 영양 리포트를, 이천 지역 아동에게는 방학 중 식사권을 지원하며, SK하이닉스 임직원들도 직접 조리 체험 프로그램에 참여해 아이들과 함께합니다.", "stats": [{"n": "16,473건", "l": "1차년도 누적 배송"}, {"n": "420명", "l": "직접 수혜(어르신 360+아동 60)"}, {"n": "227건", "l": "AI 맞춤 영양 리포트 발행"}, {"n": "97.4%", "l": "아동 식사권 이용률"}], "note": null, "timeline": [{"date": "2025.8", "label": "1차년도 시작", "desc": "AI 영양사 연계 행복도시락, 플랫폼 기반 식사권 지원 등 4개 세부사업 개시"}, {"date": "2025.10.21", "label": "여주시청 협약식", "desc": "지역 취약계층 행복도시락 지원 협약 체결, 1차년도 누적 16,473건 배송"}, {"date": "2026.9~2027.3", "label": "2차년도 확대", "desc": "행복도시락 10,140식 제공 및 냉동탑차 2대 추가, 식생활 인증 400건 목표"}, {"date": "2027.1 (예정)", "label": "3차년도 결과보고", "desc": "1~3차 통합 성과 결과보고 예정"}], "photos": [["img/cases/ph281.jpg", "2025.10.21 여주시청 — 지역 취약계층 행복도시락 지원 협약식"], ["img/cases/ph282.jpg", "AI 영양사가 설계한 행복도시락 구성"], ["img/cases/ph283.jpg", "이천 아동 대상 '행복쿡' 식생활 체험교육"], ["img/cases/ph284.jpg", "이천 아동 대상 농촌 현장 체험 '푸드탐험대'"]]}}, "c4": {"cat": "기후변화대응사업(국내)", "fund": "기금후원", "photo": "img/cases/ph257.jpg", "detail": {"title": "SK에코플랜트 × 월드비전 — AI 해양정화로봇 기증 & 해양환경교육", "period": "2026.3 실무협의 → 2026.4.20 다자간 업무협약 체결 → 2026.7.29 기증식", "location": "울산 해양환경공단 울산지사 · 매암부두 해상", "budget": "재원 규모 비공개(SK에코플랜트 기증)", "partners": "SK에코플랜트(기증재원) · 월드비전(기부금 관리·사업운영) · 해양환경공단(로봇 운용·ESG데이터 관리) · ㈜쉐코(AI 해양정화로봇 공급·기술지원)", "summary": "2026년 4월 20일, SK에코플랜트는 해양환경공단·㈜쉐코·월드비전과 4자 다자간 업무협약을 체결하고 AI 해양정화로봇(무인수상선)을 도입했습니다. 협약에 따라 해양환경공단이 로봇을 월 2회 이상 정기 운용하며 수거량·운영 데이터를 ESG 성과지표로 수집·공유하고, 월드비전은 울산 지역 초등학생 대상 해양환경 교육 프로그램을 기획·운영합니다. 2026년 7월 29일 해양환경공단 울산지사에서 기증식과 해상시연 행사를 개최했습니다.", "stats": [{"n": "4개 기관", "l": "다자간 협력 체계"}, {"n": "월 2회+", "l": "AI 로봇 정기 운용(권장기준)"}, {"n": "2026.12", "l": "협약 유효기간(ESG데이터 제공은 이후 지속)"}], "note": null, "timeline": [{"date": "2026.3.18", "label": "실무자회의", "desc": "ESG추진 다자간 업무협약 관련 실무자회의 — SK에코플랜트(재원)·월드비전(중개)·해양환경공단(수탁·운영) 역할분담 논의"}, {"date": "2026.4.20", "label": "다자간 업무협약 체결", "desc": "SK에코플랜트 The Zero회의실에서 4개 기관 업무협약식 개최, AI 로봇 도입·해양환경교육·ESG데이터 공유 등 협약"}, {"date": "2026.7.29", "label": "AI 해양정화로봇 기증식", "desc": "해양환경공단 울산지사에서 기증식 및 매암부두 해상시연 행사 개최"}], "photos": [["img/cases/ph289.jpg", "2026.4.20 다자간 업무협약식 — 해양환경공단·SK에코플랜트·㈜쉐코·월드비전 4자 협약 체결"], ["img/cases/ph290.jpg", "AI 해양정화로봇(무인수상선) 실물"]]}}, "c5": {"cat": "기후변화대응사업(국내)", "fund": "기금후원", "photo": "img/cases/ph295.jpg"}, "c6": {"cat": "소셜임팩트", "fund": "기금후원", "photo": "img/cases/ph267.jpg"}, "c7": {"cat": "국제-소득증대사업", "fund": "기금후원", "photo": "img/cases/ph307.jpg"}, "c8": {"cat": "긴급구호", "fund": "기금후원", "photo": "img/cases/ph273.jpg"}, "c9": {"cat": "국내-꿈지원사업", "fund": "기금후원", "photo": "img/cases/ph216.jpg"}, "c10": {"cat": "글로벌 CSR · 교육·기후", "detail": {"title": "KB증권 × 월드비전 — 인도네시아 무지개교실·무지개숲", "period": "2025.9 (무지개교실 완공식 · 무지개숲 협약)", "location": "인도네시아 북자카르타 칠린싱(Cilincing) 지역 알 라흐마 사립학교 · 카푹 무아라(Kapuk Muara) 지역", "partners": "KB증권(사업 후원) · KB밸버리증권(KB증권 인도네시아 현지법인, 대상 선정부터 시공까지 협력) · 월드비전(대상 선정부터 시공까지 협력)", "summary": "KB증권은 인도네시아 현지법인 KB밸버리증권, 월드비전과 함께 홍수 등 자연재해가 잦은 북자카르타 칠린싱 지역의 알 라흐마 사립학교에 '무지개교실'을 완공했습니다. 교실과 컴퓨터실을 고치고 학교에 태양광 패널을 설치했으며, 완공식에서 학생들에게 학용품 세트를 전달했습니다. 같은 시기 '무지개숲' 사업으로 카푹 무아라 지역에 맹그로브 20만 그루를 심는 협약을 맺었습니다.", "stats": [{"n": "교실·컴퓨터실", "l": "개보수"}, {"n": "태양광 패널", "l": "학교 설치"}, {"n": "20만 그루", "l": "맹그로브 식재 협약 (카푹 무아라)"}], "note": "맹그로브 20만 그루는 2025년 9월 협약 기준의 식재 계획이며, 완료 수치가 아닙니다.", "timeline": [{"date": "2025.9.10", "label": "무지개교실 완공식", "desc": "북자카르타 칠린싱 알 라흐마 사립학교 · 학용품 세트 전달"}, {"date": "2025.9", "label": "무지개숲 협약", "desc": "카푹 무아라 지역 맹그로브 20만 그루 식재 협약"}]}, "src": "스마트투데이·아시아경제 보도(2025.9.15)"}};
+const CASE_X={"c1": {"cat": "기후변화대응사업(국내)", "fund": "기금후원", "photo": "img/cases/ph280.jpg", "detail": {"title": "SK하이닉스 × 월드비전 — 청주 도심 도시숲 조성사업", "period": "2024.7 ~ 2026.12 (준공식 2026.10 예정)", "location": "충북 청주시 흥덕구 SK로 3km 구간(그린로드) + SK하이닉스 청주캠퍼스 0.3km(에메랄드로드)", "budget": "총사업비 58억 5,650만원", "partners": "SK하이닉스(사업비지원) · 월드비전(사업총괄·관리) · 충북공동모금회(배분·모니터링) · 생명의숲(조성기획·성과측정) · 청주시(민관협력·사후관리)", "summary": "2024년 7월, SK하이닉스와 월드비전은 충북공동모금회·생명의숲·청주시와 손잡고 청주 도심 한복판에 도시숲을 조성하는 프로젝트에 착수했습니다. 청주시 시목인 느티나무를 중심으로 교목·관목을 심어 미세먼지와 열섬현상에 시달리는 도심에 숨통을 틔우고, 2025년 11월 착공식을 시작으로 2026년 준공을 향해 가고 있습니다.", "stats": [{"n": "58.6억원", "l": "총사업비"}, {"n": "3,300㎡", "l": "조성면적(SK로 양방)"}, {"n": "3.6톤/년", "l": "미세먼지 흡수 예상효과"}, {"n": "800톤/년", "l": "온실가스 저감 예상효과"}], "note": "환경 성과 수치는 준공 후 실측 전까지의 계획 기준 예상효과입니다.", "timeline": [{"date": "2024.7", "label": "협약 체결", "desc": "SK하이닉스·월드비전·충북공동모금회·생명의숲·청주시 5자 MOU 체결"}, {"date": "2024.7~2025.11", "label": "조성 착수", "desc": "느티나무 중심 교목·관목 약 85,000주 식재 계획 수립 및 1~2차년도 조성"}, {"date": "2025.11.10", "label": "착공식 개최", "desc": "청주시 SK로 일대에서 착공식 진행, 청주시장·SK하이닉스 부사장 등 참석"}, {"date": "2026.10 (예정)", "label": "준공", "desc": "3차년도 준공 및 SKT LoRa망 기반 생육·탄소저감 원격관제 개시"}], "photos": [["img/cases/ph277.jpg", "7차 추진협의회 — 사업 진행상황 점검회의"], ["img/cases/ph278.jpg", "식재 현장 — 굴착기를 활용한 교목 식재 작업"], ["img/cases/ph279.jpg", "SK하이닉스 청주캠퍼스 인근 조성 현장 점검"], ["img/cases/ph280.jpg", "2025.11.10 착공식 시삽 세리머니 — SK하이닉스·월드비전·청주시 관계자 참석"]]}}, "c2": {"cat": "국내-꿈지원사업", "fund": "기금후원", "photo": "img/cases/ph285.jpg", "detail": {"title": "SK이노베이션 × 월드비전 — SK 1% 행복나눔 꿈지원·난치병치료비 지원사업", "period": "2018.6 ~ 현재 (9년째, 분기별 후원)", "location": "울산·경남 지역", "budget": "누적 후원금 약 39.7억원(2018~2026, 순수사업비 기준 약 37.6억원)", "partners": "SK이노베이션(재원, 사회복지공동모금회 경유 배분) · 월드비전 경남울산사업본부(사업운영·사례관리·운영자문위원회) · 사회복지공동모금회(CCK)", "summary": "2018년 6월 시작된 SK이노베이션의 'SK 1% 행복나눔' 후원은 사회복지공동모금회를 통해 월드비전 경남울산사업본부로 배분되어, 울산·경남 지역 난치병·소아암 아동의 치료비와 저소득 청소년의 꿈지원사업을 9년째 이어오고 있습니다. 2018~2026년 누적으로 난치병·소아암 아동 365명(334가구, 27.5억원), 꿈지원 아동·청소년 206명(190가구, 10.2억원)을 지원했으며, 매 분기 정기 후원과 운영자문위원회(교육·의료 전문가 7인) 심의를 거쳐 지속적으로 대상자를 선정·관리합니다.", "stats": [{"n": "39.7억원", "l": "누적 후원금(2018~2026)"}, {"n": "365명", "l": "누적 난치병·소아암 치료비 지원(334가구)"}, {"n": "206명", "l": "누적 꿈지원사업 지원(190가구)"}, {"n": "9년째", "l": "연속 후원(2018~현재)"}], "note": null, "timeline": [{"date": "2018.6", "label": "후원 시작", "desc": "SK이노베이션 'SK 1% 행복나눔', 사회복지공동모금회 경유 아동 난치병지원·꿈지원사업 첫 배분"}, {"date": "2018~2026", "label": "누적 실적(9년차)", "desc": "난치병·소아암 아동 365명(334가구, 순수사업비 27.5억원), 꿈지원 아동·청소년 206명(190가구, 순수사업비 10.2억원) 누적 지원"}, {"date": "2026.5", "label": "꿈나무 지원금 전달식", "desc": "'SK이노베이션 1% 행복나눔 꿈나무 지원금 전달식' 개최, 총 지원금 1억 2천만원 전달"}, {"date": "2026", "label": "지속 지원", "desc": "난치병 아동 50명(지속 39명+신규 11명), 꿈지원 15명 지속 지원, 운영자문위원회(위원장: 월드비전 경남울산사업본부장 등 7인) 운영"}], "photos": [["img/cases/ph285.jpg", "2026.5 SK이노베이션 1% 행복나눔 꿈나무 지원금 전달식 — 총 지원금 1억 2천만원"], ["img/cases/ph286.jpg", "국방부장관기 태권도대회 여자중등부 2위 — 꿈지원 대상 청소년 입상"], ["img/cases/ph287.jpg", "울산광역시교육감배 테니스대회 남고부 복식 1위 — 꿈지원 대상 청소년 입상"], ["img/cases/ph288.jpg", "2025 로봇올림피아드 창원전국지능로봇경진대회 다수 입상 — 꿈지원 대상 청소년 활동"]]}}, "c3": {"cat": "국내-식생활취약아동지원사업", "fund": "임직원참여형", "photo": "img/cases/ph234.jpg", "detail": {"title": "SK하이닉스 × 월드비전 — 행복도시락 AI 영양사", "period": "2025.8 ~ 2027.2 (1~3차)", "location": "경기 광주·안성·여주·용인(어르신) / 경기 이천(아동)", "budget": "총사업비 12억 6,368만원(1~3차)", "partners": "SK하이닉스(후원) · 월드비전(총괄) · 행복투게더 이천점(제조·배송) · ㈜나눔비타민(AI·플랫폼)", "summary": "2025년 8월 시작된 '행복도시락' 사업은 SK하이닉스의 후원으로 경기도 5개 지역의 취약계층 어르신과 아동에게 AI 기반 맞춤 영양 지원을 제공합니다. 어르신께는 매주 밑반찬 도시락과 AI 영양 리포트를, 이천 지역 아동에게는 방학 중 식사권을 지원하며, SK하이닉스 임직원들도 직접 조리 체험 프로그램에 참여해 아이들과 함께합니다.", "stats": [{"n": "16,473건", "l": "1차년도 누적 배송"}, {"n": "420명", "l": "직접 수혜(어르신 360+아동 60)"}, {"n": "227건", "l": "AI 맞춤 영양 리포트 발행"}, {"n": "97.4%", "l": "아동 식사권 이용률"}], "note": null, "timeline": [{"date": "2025.8", "label": "1차년도 시작", "desc": "AI 영양사 연계 행복도시락, 플랫폼 기반 식사권 지원 등 4개 세부사업 개시"}, {"date": "2025.10.21", "label": "여주시청 협약식", "desc": "지역 취약계층 행복도시락 지원 협약 체결, 1차년도 누적 16,473건 배송"}, {"date": "2026.9~2027.3", "label": "2차년도 확대", "desc": "행복도시락 10,140식 제공 및 냉동탑차 2대 추가, 식생활 인증 400건 목표"}, {"date": "2027.1 (예정)", "label": "3차년도 결과보고", "desc": "1~3차 통합 성과 결과보고 예정"}], "photos": [["img/cases/ph281.jpg", "2025.10.21 여주시청 — 지역 취약계층 행복도시락 지원 협약식"], ["img/cases/ph282.jpg", "AI 영양사가 설계한 행복도시락 구성"], ["img/cases/ph283.jpg", "이천 아동 대상 '행복쿡' 식생활 체험교육"], ["img/cases/ph284.jpg", "이천 아동 대상 농촌 현장 체험 '푸드탐험대'"]]}}, "c4": {"cat": "기후변화대응사업(국내)", "fund": "기금후원", "photo": "img/cases/ph257.jpg", "detail": {"title": "SK에코플랜트 × 월드비전 — AI 해양정화로봇 기증 & 해양환경교육", "period": "2026.3 실무협의 → 2026.4.20 다자간 업무협약 체결 → 2026.7.29 기증식", "location": "울산 해양환경공단 울산지사 · 매암부두 해상", "budget": "재원 규모 비공개(SK에코플랜트 기증)", "partners": "SK에코플랜트(기증재원) · 월드비전(기부금 관리·사업운영) · 해양환경공단(로봇 운용·ESG데이터 관리) · ㈜쉐코(AI 해양정화로봇 공급·기술지원)", "summary": "2026년 4월 20일, SK에코플랜트는 해양환경공단·㈜쉐코·월드비전과 4자 다자간 업무협약을 체결하고 AI 해양정화로봇(무인수상선)을 도입했습니다. 협약에 따라 해양환경공단이 로봇을 월 2회 이상 정기 운용하며 수거량·운영 데이터를 ESG 성과지표로 수집·공유하고, 월드비전은 울산 지역 초등학생 대상 해양환경 교육 프로그램을 기획·운영합니다. 2026년 7월 29일 해양환경공단 울산지사에서 기증식과 해상시연 행사를 개최했습니다.", "stats": [{"n": "4개 기관", "l": "다자간 협력 체계"}, {"n": "월 2회+", "l": "AI 로봇 정기 운용(권장기준)"}, {"n": "2026.12", "l": "협약 유효기간(ESG데이터 제공은 이후 지속)"}], "note": null, "timeline": [{"date": "2026.3.18", "label": "실무자회의", "desc": "ESG추진 다자간 업무협약 관련 실무자회의 — SK에코플랜트(재원)·월드비전(중개)·해양환경공단(수탁·운영) 역할분담 논의"}, {"date": "2026.4.20", "label": "다자간 업무협약 체결", "desc": "SK에코플랜트 The Zero회의실에서 4개 기관 업무협약식 개최, AI 로봇 도입·해양환경교육·ESG데이터 공유 등 협약"}, {"date": "2026.7.29", "label": "AI 해양정화로봇 기증식", "desc": "해양환경공단 울산지사에서 기증식 및 매암부두 해상시연 행사 개최"}], "photos": [["img/cases/ph289.jpg", "2026.4.20 다자간 업무협약식 — 해양환경공단·SK에코플랜트·㈜쉐코·월드비전 4자 협약 체결"], ["img/cases/ph290.jpg", "AI 해양정화로봇(무인수상선) 실물"]]}}, "c5": {"cat": "기후변화대응사업(국내)", "fund": "기금후원", "photo": "img/cases/ph295.jpg"}, "c6": {"cat": "소셜임팩트", "fund": "기금후원", "photo": "img/cases/ph267.jpg"}, "c7": {"cat": "국제-소득증대사업", "fund": "기금후원", "photo": "img/cases/ph307.jpg"}, "c8": {"cat": "긴급구호", "fund": "기금후원", "photo": "img/cases/ph273.jpg"}, "c9": {"cat": "국내-꿈지원사업", "fund": "기금후원", "photo": "img/cases/ph216.jpg"}, "c10": {"cat": "글로벌 CSR · 교육·기후", "detail": {"title": "KB증권 × 월드비전 — 인도네시아 무지개교실·무지개숲", "period": "2025.9 (무지개교실 완공식 · 무지개숲 협약)", "location": "인도네시아 북자카르타 칠린싱(Cilincing) 지역 알 라흐마 사립학교 · 카푹 무아라(Kapuk Muara) 지역", "partners": "KB증권(사업 후원) · KB밸버리증권(KB증권 인도네시아 현지법인, 대상 선정부터 시공까지 협력) · 월드비전(대상 선정부터 시공까지 협력)", "summary": "KB증권은 인도네시아 현지법인 KB밸버리증권, 월드비전과 함께 홍수 등 자연재해가 잦은 북자카르타 칠린싱 지역의 알 라흐마 사립학교에 '무지개교실'을 완공했습니다. 교실과 컴퓨터실을 고치고 학교에 태양광 패널을 설치했으며, 완공식에서 학생들에게 학용품 세트를 전달했습니다. 같은 시기 '무지개숲' 사업으로 카푹 무아라 지역에 맹그로브 20만 그루를 심는 협약을 맺었습니다.", "stats": [{"n": "교실·컴퓨터실", "l": "개보수"}, {"n": "태양광 패널", "l": "학교 설치"}, {"n": "20만 그루", "l": "맹그로브 식재 협약 (카푹 무아라)"}], "note": "맹그로브 20만 그루는 2025년 9월 협약 기준의 식재 계획이며, 완료 수치가 아닙니다.", "timeline": [{"date": "2025.9.10", "label": "무지개교실 완공식", "desc": "북자카르타 칠린싱 알 라흐마 사립학교 · 학용품 세트 전달"}, {"date": "2025.9", "label": "무지개숲 협약", "desc": "카푹 무아라 지역 맹그로브 20만 그루 식재 협약"}]}, "src": "스마트투데이·아시아경제 보도(2025.9.15)"}, "c11": {"cat": "글로벌 CSR · 기후변화대응", "photo": "assets/lib/mangroveIndonesia/cover.jpg", "detail": {"title": "인도네시아 수라바야 맹그로브 복원 및 산림어업 사업", "period": "2023.11 ~ 2026.12 (시범사업 2023.11~2024.10 · 본사업 2024.11~2026.12)", "location": "인도네시아 동부 자바 주 수라바야 시 케푸티(Keputih)·원오레조(Wonorejo) 마을", "partners": "한국월드비전 · 인도네시아 월드비전(Wahana Visi Indonesia) · 지역 주민 그룹(Cahaya Keputih, Trunojoyo)", "summary": "맹그로브 조림과 산림어업(silvo-fishery)으로 수라바야 지역 70ha의 맹그로브 숲을 복원하고, 주민의 소득 증대와 생계 안정을 지원해 기후변화에 대한 회복탄력성을 높이는 사업입니다. 지속가능한 방법의 맹그로브 복원, 산림어업 중심의 생계역량 강화, 지역사회와 아동·청소년의 환경보호 인식 제고를 함께 추진합니다.", "stats": [{"n": "70ha", "l": "맹그로브 복원 목표"}, {"n": "약 1,200명", "l": "직접 수혜자 (지역주민)"}, {"n": "25,615본", "l": "맹그로브 식재 (2024.6~8, 1·2차)"}, {"n": "220명", "l": "아동 참여 캠페인 (유아·부모·교사)"}], "note": "2024.12 기준 진행 현황입니다. 1차 모니터링(2024.9)의 구역별 생존율은 15~63%였습니다.", "timeline": [{"date": "2023.11", "label": "시범사업 착수", "desc": "수라바야 시 토지 사용 허가 획득 후 사업 시작"}, {"date": "2024.6", "label": "1차 맹그로브 식재", "desc": "15,000본 조달·식재"}, {"date": "2024.7~8", "label": "2차 맹그로브 식재", "desc": "10,615본 조달·식재"}, {"date": "2024.9", "label": "1차 모니터링", "desc": "18개 구역 생존율 15~63%"}, {"date": "2024", "label": "산림어업 시범 양식장 운영", "desc": "맹그로브 600본 식재, 새우 치어 10,000마리·밀크피쉬 치어 7,500마리 투입"}, {"date": "2024.11~2026.12", "label": "본사업", "desc": "주민 그룹 조직화, 산림어업 확산, 아동·청소년 기후행동 참여"}]}, "src": "월드비전 국제사업 사례 자료(2024.12 기준) · 자료실 ‘인도네시아 맹그로브 복원 및 산림어업 사례’"}};
 const CASE_AREAS=[["all","전체"],["dom","국내사업"],["intl","글로벌 CSR"],["cs","기후·소셜임팩트"],["er","긴급구호"]];
 let partnerArea="all";
-const isEr=c=>caseArea(c).every(a=>a==="er");
+const isEr=c=>c.p.every(id=>byId[id].area==="er");
 const pcCard=c=>{const x=CASE_X[c.id]||{};return `
       <article class="pcard">
         <button class="pc-ph" data-case="${c.id}" aria-label="${esc(c.co)} 상세 사례 보기">${x.photo?`<img src="${x.photo}" alt="" loading="lazy">`:`<span class="pc-noimg"><b>${esc(c.co)} × World Vision</b><small>${esc((x.detail&&x.detail.location||"").split(" ")[0])}</small></span>`}</button>
@@ -2930,7 +2931,7 @@ function vPartners(){
     <div class="filterbar2" role="group" aria-label="영역 선택">
       ${[...CASE_AREAS.filter(a=>a[0]!=="er"),["local","로컬 임팩트"],CASE_AREAS.find(a=>a[0]==="er")].map(([k,t])=>`<button class="chip" id="pa-${k}" data-parea="${k}" aria-pressed="${partnerArea===k}">${t}<em>${k==="all"?CASES.length+LOCAL.length:k==="local"?LOCAL.length:CASES.filter(c=>caseArea(c).includes(k)).length}</em></button>`).join("")}
     </div>
-    <div class="pcards">${list.filter(c=>partnerArea==="er"||!isEr(c)).map(pcCard).join("")}${partnerArea==="all"||partnerArea==="local"?LOCAL.map(localPcard).join(""):""}${partnerArea==="all"?list.filter(isEr).map(pcCard).join(""):""}</div>
+    <div class="pcards">${list.filter(c=>partnerArea!=="all"||!isEr(c)).map(pcCard).join("")}${partnerArea==="all"||partnerArea==="local"?LOCAL.map(localPcard).join(""):""}${partnerArea==="all"?list.filter(isEr).map(pcCard).join(""):""}</div>
     <p class="src">출처: 월드비전 파트너십 페이지 협력 사례 (wvcsr.github.io) · 로컬 임팩트 사례: 월드비전 기후&amp;소셜임팩트팀 발표(2026.9), 「해방프로젝트 임팩트리포트」(2025), 월드비전 기업후원 소식(2026.11), 전통시장 AI 상생 솔루션 제안서 · 전통시장 AI 상생 솔루션은 제안 단계 모델입니다.</p>
 
     <div class="sec-head hl-head" style="margin-top:96px"><div class="label">Highlight</div><h2>WV CSR HIGHLIGHT</h2></div>
@@ -2939,7 +2940,6 @@ function vPartners(){
       <figure><img src="img/eshare.jpg" alt="E-share 전기차 전달" loading="lazy"><figcaption><b>E-share 친환경 EV 패키지</b><a href="#p-infra">자세히 보기 →</a></figcaption></figure>
       <figure><img src="img/infra.jpg" alt="큰마음 어린이 도서관 개관식" loading="lazy"><figcaption><b>큰마음 어린이 도서관 개관식</b><a href="#p-infra">자세히 보기 →</a></figcaption></figure>
     </div>
-    <div class="memo-inline memo-only"><b>INTERNAL · 확인 필요</b>기업 로고 파일이 없어 기업명으로 표시했습니다. 공개 가능한 로고 파일을 받으면 카드에 추가합니다. 상세 사례(기간·지역·예산·파트너·추진 경과)는 SK 관련 4건만 원문 자료가 있습니다.</div>
   </div>`;
 }
 function openCase(id){
@@ -2949,8 +2949,8 @@ function openCase(id){
   $("#modalBody").innerHTML=`<div class="cs">
     ${x.photo?`<div class="cs-ph"><img src="${x.photo}" alt=""></div>`:""}
     <div class="eyebrow">파트너십 사례 · ${areas}</div>
-    <div class="cs-logo">${coLogo(c.co)}<span>× World Vision</span></div>
-    <h2>${esc(c.co)} × 월드비전</h2>
+    ${c.wv?"":`<div class="cs-logo">${coLogo(c.co)}<span>× World Vision</span></div>`}
+    <h2>${c.wv?esc(c.co):`${esc(c.co)} × 월드비전`}</h2>
     <p class="cs-t">${esc(d&&d.title?d.title.replace(/^.*?—\s*/,""):c.t)}</p>
     ${rows.length?`<dl class="cs-meta">${rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`:""}
     <section><h3>협력 개요</h3><p>${esc(d&&d.summary?d.summary:c.d)}</p>${d&&d.summary?`<p class="cs-sum">${esc(c.d)}</p>`:""}</section>
@@ -3024,7 +3024,7 @@ function vDetail(p){
   // 04
   if(p.target){const rows=p.target.filter(r=>r[1]!==null), miss=p.target.filter(r=>r[1]===null);
     secs.push(["target","주요 대상 및 사업 지역",`<table class="ttable"><tbody>${rows.map(([k,v])=>`<tr><th>${k}</th><td>${v}</td></tr>`).join("")}
-    ${miss.map(([k])=>`<tr class="memo-only"><th>${k}</th><td class="todo">내부 확인 필요 · 제안서에 명시되지 않았습니다</td></tr>`).join("")}</tbody></table>`])}
+    </tbody></table>`])}
   // 05
   secs.push(["content","구체적인 사업 내용과 운영 방식",`<div class="blocks">${p.content.map(c=>`<div class="blk ${c.dark?"dark":""}"><span class="tg">${c.tg}</span><h3>${c.h}</h3><ul>${c.items.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("")}</div>
     ${p.process?`<p class="subh">추진 절차</p><div class="facts">${p.process.map(([a,b])=>`<div class="fact"><b style="font-size:16px;color:var(--orange-ink)">${a}</b><span>${b}</span></div>`).join("")}</div>`:""}`]);
@@ -3035,13 +3035,12 @@ function vDetail(p){
   secs.push(["results","실제 운영 사례 및 주요 성과",`
     <div class="stats-row">${st.map(([v,l])=>`<div><b class="lat">${v}</b><span>${l}</span></div>`).join("")}</div>
     <p class="src" style="margin-top:-18px;margin-bottom:24px">* 2025년도 사업기준</p>
-    ${cs.length?`<p class="subh">기업 협력 사례</p><div class="ccases">${cs.map(c=>`<div class="ccase">${coLogo(c.co,"sm")}<b>${c.t}</b><span>${c.d}</span></div>`).join("")}</div><p class="src">출처: 월드비전 파트너십 페이지 협력 사례</p>`:`<div class="memo-inline memo-only"><b>INTERNAL</b>이 사업과 연결된 기업 협력 사례 자료가 아직 없습니다. 사례 추가가 필요합니다.</div>`}
+    ${cs.length?`<p class="subh">기업 협력 사례</p><div class="ccases">${cs.map(c=>`<div class="ccase">${coLogo(c.co,"sm")}<b>${c.t}</b><span>${c.d}</span></div>`).join("")}</div><p class="src">출처: 월드비전 파트너십 페이지 협력 사례</p>`:""}
     ${p.sdg.length?`<div class="sdgs">${p.sdg.map(s=>`<span>${s}</span>`).join("")}</div>`:""}`]);
   // 08
   if(p.gallery.length)secs.push(["gallery","관련 사진",`<div class="gal">${p.gallery.map(([f,c])=>`<figure><button data-img="${f}" data-cap="${esc(c)}" aria-label="${esc(c)} 크게 보기"><img src="img/${f}.jpg" alt="${esc(c)}" loading="lazy"></button><figcaption>${c}</figcaption></figure>`).join("")}</div>`]);
   // 09
-  secs.push(["discuss","함께 만드는 우리 기업만의 협력 모델",`<ol class="disc">${p.discuss.map((x,i)=>`<li><span class="lat">0${i+1}</span><span>${x}</span></li>`).join("")}</ol>
-    <div class="memo-inline memo-only"><b>INTERNAL · 확인 필요</b>${p.check.map(x=>`· ${x}`).join("<br>")}</div>`]);
+  secs.push(["discuss","함께 만드는 우리 기업만의 협력 모델",`<ol class="disc">${p.discuss.map((x,i)=>`<li><span class="lat">0${i+1}</span><span>${x}</span></li>`).join("")}</ol>`]);
   // 10
   secs.push(["related","관련 사업 및 연계 가능한 협력 방식",`<div class="rel">${p.related.map(id=>byId[id]).map(r=>`<a href="#p-${r.id}"><span class="ph">${imgTag(r)}</span><span><small>${r.code} · ${AREAS[r.area].name}</small><b>${r.t}</b></span></a>`).join("")}</div>
     <p class="subh">연계 가능한 협력 방식</p><div class="kw"><div style="grid-column:1/-1" class="chips">${Object.keys(p.modes).map(k=>`<button class="chip" data-go-mode="${k}">${modeName[k]}<em>${cnt("mode",k)}</em></button>`).join("")}</div></div>`]);
@@ -3050,7 +3049,7 @@ function vDetail(p){
   return `
   <div class="dtop"><div class="wrap">
     <button class="back" id="back">← 이전 화면으로</button>
-    <div class="dacts"><button class="btn sm" id="sumBtn">핵심 요약 보기</button><button class="btn sm memo-only flex" id="memoBtn">발표자 메모</button>${addBtn(p.id)}</div>
+    <div class="dacts"><button class="btn sm" id="sumBtn">핵심 요약 보기</button>${addBtn(p.id)}</div>
   </div></div>
   <section class="dhero">
     <div class="copy">
@@ -4497,7 +4496,6 @@ function wmSite(s){
       <div><dt>연락처</dt><dd>${s.phone?`<a href="tel:${s.phone.replace(/[^\d]/g,"")}">${esc(s.phone)}</a>`:"확인 필요"}</dd></div>
       ${s.children?`<div><dt>지원아동</dt><dd>${s.children.toLocaleString()}명</dd></div>`:""}
       ${s.opened?`<div><dt>개소일</dt><dd>${esc(s.opened)}</dd></div>`:""}
-      <div class="memo-only"><dt>주요 활동</dt><dd>공식 페이지 미기재 · 확인 필요</dd></div>
     </dl>
     ${s.geoPrecision?`<p class="wm-geo">지도 위치는 공식 주소를 변환한 ${GEO_PREC[s.geoPrecision]} 근사 위치입니다.</p>`:`<p class="wm-geo">좌표 확인 필요 · 지도에 표시되지 않습니다.</p>`}
     ${cs.length?`<div class="wm-rel"><p class="wm-sh">이 사업장의 파트너십 사례</p>${cs.map(wmCase).join("")}</div>`:""}
@@ -4698,7 +4696,6 @@ function vImpact(){
     <p class="wi-key">월드비전은 기업의 자원과 사회의 필요를 연결해, 새로운 사회문제 해결 모델을 만드는 임팩트 파트너입니다.</p>
     <p>사회문제는 하나의 기관이나 기업만의 노력으로 해결할 수 없습니다. 월드비전은 현장에서 문제를 발견하고, 기업의 전문성과 공공의 자원, 사회적기업의 혁신적인 솔루션을 연결합니다. 각자의 강점이 하나의 해결책이 되도록 설계하고, 사업의 실행부터 성과 측정, 지속가능한 확산까지 함께합니다.</p>
     <nav class="wi-ways" aria-label="4가지 핵심 방법론">${WI_WAYS.map(([id,n,en,kr,d])=>`<a href="#impact" data-scroll="${id}"><span class="sidx">${n}</span><span class="wi-en">${en}</span><b>${kr}</b><span class="d">${d}</span></a>`).join("")}</nav>
-    <div class="memo-inline memo-only"><b>INTERNAL · 발표 흐름</b>4가지 방법론 → 6단계 추진 프로세스 순서로 설명하는 보조 메뉴입니다. 산업별 역량 연결은 ‘협력 분야’ 하단, 로컬 사례는 ‘파트너십 사례’에 있습니다. 전통시장 AI 상생 솔루션은 제안 단계입니다.</div>
   </div></section>
   <nav class="anav" aria-label="우리가 일하는 방식 바로가기"><div class="wrap">
     <a href="#impact" data-scroll="wi-double">Double Impact</a><a href="#impact" data-scroll="wi-puzzle">Orange Puzzle</a><a href="#impact" data-scroll="wi-local">Local Impact</a><a href="#impact" data-scroll="wi-collective">Collective Impact</a><a href="#impact" data-scroll="wi-process">6단계 추진 프로세스</a>
@@ -4805,7 +4802,7 @@ function render(){
   else if(h==="proposal"){v.innerHTML=flowNav("proposal")+vProposal();tab="contact"}
   else if(h==="sheet"){v.innerHTML=vSheet();tab="contact"}
   else if(h.startsWith("p-")&&byId[h.slice(2)]){const p=byId[h.slice(2)];current=p;v.innerHTML=vDetail(p);tab="explore";
-    $("#memo").innerHTML=memoHTML(p);document.body.classList.add("has-memo");setupToc()}
+    setupToc()}
   else{v.innerHTML=vHome();startHero();sweepHL();initMap()}
   $$("header [data-tab]").forEach(a=>a.toggleAttribute("aria-current",a.dataset.tab===tab));
   $$("header [data-tab]").forEach(a=>{if(a.dataset.tab===tab)a.setAttribute("aria-current","page")});
@@ -4831,7 +4828,7 @@ function setupToc(){
 function setPresenter(on){S.presenter=on;save("wvp-presenter",on);document.body.classList.toggle("presenter",on);
   $("#pswitch").setAttribute("aria-pressed",String(on));$("#memo").setAttribute("aria-hidden",String(!(on&&current)));
   $$(".memo-only").forEach(el=>{el.style.display=""});toast(on?"발표자 모드를 켰습니다 · 메모는 오른쪽에 표시됩니다":"발표자 모드를 껐습니다")}
-$("#pswitch").addEventListener("click",()=>setPresenter(!S.presenter));
+
 
 document.addEventListener("click",e=>{
   const t=e.target;
@@ -4873,13 +4870,12 @@ document.addEventListener("keydown",e=>{
   if(document.body.classList.contains("modal-open"))return;
   if($("#dlgSum").open||$("#dlgImg").open)return;
   const k=e.key.toLowerCase();
-  if(k==="p"){setPresenter(!S.presenter)}
-  else if(current&&k==="s"){openSum(current)}
+  if(current&&k==="s"){openSum(current)}
   else if(current&&(e.key==="ArrowRight"||e.key==="ArrowLeft")){const i=P.indexOf(current);location.hash="p-"+P[(i+(e.key==="ArrowRight"?1:P.length-1))%P.length].id}
 });
 ["dlgSum","dlgImg"].forEach(id=>$("#"+id).addEventListener("click",e=>{if(e.target.id===id)e.target.close()}));
 
-document.body.classList.toggle("presenter",S.presenter);$("#pswitch").setAttribute("aria-pressed",String(S.presenter));
+S.presenter=false;try{localStorage.removeItem("wvp-presenter")}catch(e){}document.body.classList.remove("presenter");
 const fm=$("#footMount"); if(fm) fm.outerHTML=footerHTML();
 lastRoute=(location.hash||"#home").slice(1);
 render();
